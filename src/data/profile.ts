@@ -11,7 +11,8 @@ export interface Milestone {
 
 export interface Profile {
   name: string;
-  shortName: string;
+  /** Nombre repartido en dos líneas para titulares a gran escala. */
+  nameLines: [string, string];
   title: string;
   location: string;
   manifesto: string;
@@ -32,8 +33,8 @@ export interface Profile {
 
 /* TODO: reemplazar correo, teléfono y enlaces por los datos reales. */
 export const profile: Profile = {
-  name: "Diego Fernando",
-  shortName: "Diego Fernando",
+  name: "Diego Fernando Galindo Noguera",
+  nameLines: ["Diego Fernando", "Galindo Noguera"],
   title: "Realizador audiovisual · Director y editor",
   location: "Colombia · Disponible para viajar",
   manifesto: "Historias reales, filmadas con paciencia y montadas con ritmo.",

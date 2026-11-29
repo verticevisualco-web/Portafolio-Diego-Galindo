@@ -51,7 +51,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
           {site.labels.skipToContent}
         </a>
         <PillNav
-          brand={profile.shortName}
+          brand={profile.nameLines}
           items={site.nav}
           socials={profile.socials}
           email={profile.contact.email}
@@ -66,6 +66,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         <main id="contenido">{children}</main>
         <Footer
           name={profile.name}
+          nameLines={profile.nameLines}
           email={profile.contact.email}
           socials={profile.socials}
           nav={site.nav}

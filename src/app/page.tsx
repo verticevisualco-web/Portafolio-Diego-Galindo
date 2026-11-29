@@ -36,7 +36,7 @@ export default function HomePage() {
     <>
       <ShowreelHero
         showreel={showreel}
-        name={profile.name}
+        nameLines={profile.nameLines}
         title={profile.title}
         manifesto={profile.manifesto}
         location={profile.location}

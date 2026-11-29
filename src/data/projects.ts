@@ -122,7 +122,7 @@ export const projects: Project[] = [
     format: "4K · 16:9 · 50 fps",
     duration: "03:40",
     credits: [
-      { role: "Dirección y montaje", name: "Diego Fernando" },
+      { role: "Dirección y montaje", name: "Diego Fernando Galindo Noguera" },
       { role: "Cámara B", name: "Por confirmar" },
       { role: "Sonido", name: "Por confirmar" },
     ],
@@ -156,7 +156,7 @@ export const projects: Project[] = [
     format: "4K · 9:16 · 24 fps",
     duration: "01:00",
     credits: [
-      { role: "Dirección y fotografía", name: "Diego Fernando" },
+      { role: "Dirección y fotografía", name: "Diego Fernando Galindo Noguera" },
       { role: "Producción", name: "Por confirmar" },
     ],
   },
@@ -189,7 +189,7 @@ export const projects: Project[] = [
     format: "4K · 2.39:1 en 16:9 · 24 fps",
     duration: "08:20",
     credits: [
-      { role: "Dirección y cámara BTS", name: "Diego Fernando" },
+      { role: "Dirección y cámara BTS", name: "Diego Fernando Galindo Noguera" },
       { role: "Dirección del cortometraje", name: "Por confirmar" },
     ],
   },
@@ -222,7 +222,7 @@ export const projects: Project[] = [
     format: "6K · 4:5 · 24 fps",
     duration: "01:30",
     credits: [
-      { role: "Dirección y guion", name: "Diego Fernando" },
+      { role: "Dirección y guion", name: "Diego Fernando Galindo Noguera" },
       { role: "Música original", name: "Por confirmar" },
     ],
   },

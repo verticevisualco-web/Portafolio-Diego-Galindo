@@ -1,7 +1,7 @@
 # CLAUDE.md — Portafolio Audiovisual Personal
 
 ## 1. Propósito del proyecto
-Sitio web de portafolio personal de **Diego Fernando**, realizador audiovisual, director y editor enfocado en narrativa visual, cobertura deportiva, hospitalidad (hoteles y gastronomía), piezas de marca y documentales *behind the scenes* (cortometrajes y producciones).
+Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizador audiovisual, director y editor enfocado en narrativa visual, cobertura deportiva, hospitalidad (hoteles y gastronomía), piezas de marca y documentales *behind the scenes* (cortometrajes y producciones).
 - **Objetivo principal:** Presentar un *Showreel* protagonista y casos de estudio completos que demuestren criterio visual, ejecución técnica y capacidad narrativa.
 - **Alcance:** Enfoque 100% audiovisual tradicional y cinematográfico (no incluir secciones ni menciones de flujos de IA).
 

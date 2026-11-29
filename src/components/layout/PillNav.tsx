@@ -7,7 +7,7 @@ import type { SocialLink } from "@/data/profile";
 import type { NavItem } from "@/data/site";
 
 interface PillNavProps {
-  brand: string;
+  brand: [string, string];
   items: readonly NavItem[];
   socials: SocialLink[];
   email: string;
@@ -52,9 +52,9 @@ export function PillNav({ brand, items, socials, email, labels, contactHref }: P
           <Link
             href="/"
             aria-label={labels.home}
-            className={`pointer-events-auto font-serif text-lg italic tracking-tight transition-colors duration-500 ease-cine hover:text-accent`}
+            className={`pointer-events-auto font-serif text-[0.9375rem] italic leading-[1.05] tracking-tight sm:text-lg transition-colors duration-500 ease-cine hover:text-accent`}
           >
-            {brand}
+            <span className="block sm:inline">{brand[0]}</span> <span className="block sm:inline">{brand[1]}</span>
           </Link>
 
           <div className="pointer-events-auto flex items-center gap-2 md:absolute md:left-1/2 md:-translate-x-1/2">

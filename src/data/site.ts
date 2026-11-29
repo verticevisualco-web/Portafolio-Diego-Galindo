@@ -9,7 +9,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   title: `${profile.name} · Realizador audiovisual`,
   description:
-    "Portafolio de Diego Fernando: dirección, cámara y montaje para deporte, hospitalidad, marcas y documental detrás de cámaras.",
+    `Portafolio de ${profile.name}: dirección, cámara y montaje para deporte, hospitalidad, marcas y documental detrás de cámaras.`,
   locale: "es_CO",
   nav: [
     { label: "Inicio", href: "/" },

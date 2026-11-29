@@ -1,4 +1,4 @@
-# Portafolio · Diego Fernando
+# Portafolio · Diego Fernando Galindo Noguera
 
 Portafolio audiovisual en Next.js 16 (App Router), TypeScript y Tailwind CSS v4. Pensado para desplegarse en Vercel.
 

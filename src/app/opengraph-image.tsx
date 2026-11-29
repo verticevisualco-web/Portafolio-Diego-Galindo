@@ -28,7 +28,10 @@ export default function OpenGraphImage() {
       >
         <div style={{ fontSize: 22, letterSpacing: 6, textTransform: "uppercase", color: MUTED }}>{profile.title}</div>
         <div style={{ display: "flex", flexDirection: "column" }}>
-          <div style={{ fontSize: 120, lineHeight: 1, fontFamily: "serif" }}>{profile.name}</div>
+          <div style={{ display: "flex", flexDirection: "column", fontSize: 104, lineHeight: 0.95, fontFamily: "serif" }}>
+            <span>{profile.nameLines[0]}</span>
+            <span>{profile.nameLines[1]}</span>
+          </div>
           <div style={{ width: 120, height: 2, background: ACCENT, marginTop: 40 }} />
           <div style={{ fontSize: 32, color: MUTED, marginTop: 32 }}>{profile.manifesto}</div>
         </div>

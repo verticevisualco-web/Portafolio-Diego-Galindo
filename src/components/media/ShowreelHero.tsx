@@ -7,7 +7,7 @@ import { FallbackImage } from "./FallbackImage";
 
 interface ShowreelHeroProps {
   showreel: Project;
-  name: string;
+  nameLines: [string, string];
   title: string;
   manifesto: string;
   location: string;
@@ -19,7 +19,7 @@ interface ShowreelHeroProps {
  * itálica y un botón fino. El reproductor se abre en una capa modal y el <iframe>
  * solo existe mientras esa capa está abierta.
  */
-export function ShowreelHero({ showreel, name, title, manifesto, location, labels }: ShowreelHeroProps) {
+export function ShowreelHero({ showreel, nameLines, title, manifesto, location, labels }: ShowreelHeroProps) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [playing, setPlaying] = useState(false);
 
@@ -40,7 +40,6 @@ export function ShowreelHero({ showreel, name, title, manifesto, location, label
   const sources = showreel.poster
     ? [showreel.poster, ...youtubeThumbnailChain(showreel.youtubeId)]
     : youtubeThumbnailChain(showreel.youtubeId);
-  const [first, ...rest] = name.split(" ");
 
   return (
     <section className="film-grain relative h-[100svh] min-h-[36rem] overflow-hidden bg-elevated">
@@ -56,11 +55,10 @@ export function ShowreelHero({ showreel, name, title, manifesto, location, label
       <div aria-hidden className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-accent/[0.07] to-transparent" />
 
       <div className="container-editorial relative flex h-full flex-col justify-between pb-8 pt-[calc(var(--nav-height)+2.5rem)] md:pb-10">
-        <div className="reveal max-w-3xl">
-          <h1 className="font-serif text-6xl italic leading-[0.9] tracking-tight sm:text-7xl md:text-[8.5rem]">
-            {first}
-            <br />
-            {rest.join(" ")}
+        <div className="reveal max-w-5xl">
+          <h1 className="font-serif text-5xl italic leading-[0.9] tracking-tight sm:text-7xl md:text-8xl lg:text-[8.5rem]">
+            <span className="block">{nameLines[0]}</span>
+            <span className="block">{nameLines[1]}</span>
           </h1>
           <p className="mt-6 text-xs uppercase tracking-[0.22em] text-muted">{title}</p>
           <p className="mt-1 text-xs uppercase tracking-[0.22em] text-muted">{location}</p>

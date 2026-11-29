@@ -4,6 +4,7 @@ import type { NavItem } from "@/data/site";
 
 interface FooterProps {
   name: string;
+  nameLines: [string, string];
   email: string;
   socials: SocialLink[];
   nav: readonly NavItem[];
@@ -11,7 +12,7 @@ interface FooterProps {
 }
 
 /** Cierre con pregunta, contacto directo y el nombre a escala monumental. */
-export function Footer({ name, email, socials, nav, labels }: FooterProps) {
+export function Footer({ name, nameLines, email, socials, nav, labels }: FooterProps) {
   const year = new Date().getFullYear();
 
   return (
@@ -43,10 +44,13 @@ export function Footer({ name, email, socials, nav, labels }: FooterProps) {
 
       <p
         aria-hidden
-        className="mt-16 select-none whitespace-nowrap text-center font-serif text-[clamp(3.5rem,15.5vw,17rem)] leading-[0.8] tracking-[-0.03em] text-fg md:mt-24"
+        className="mt-16 select-none text-center font-serif text-[clamp(3rem,14vw,15rem)] leading-[0.85] tracking-[-0.03em] text-fg md:mt-24"
       >
-        {name}
-        <span className="text-accent">{labels.dot}</span>
+        <span className="block whitespace-nowrap">{nameLines[0]}</span>
+        <span className="block whitespace-nowrap italic">
+          {nameLines[1]}
+          <span className="not-italic text-accent">{labels.dot}</span>
+        </span>
       </p>
 
       <div className="container-editorial mt-8 flex flex-col gap-4 border-t border-line py-6 text-[0.6875rem] uppercase tracking-[0.16em] text-muted md:flex-row md:items-center md:justify-between">
