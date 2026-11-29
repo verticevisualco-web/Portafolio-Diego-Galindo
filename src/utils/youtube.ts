@@ -1,37 +1,3 @@
-const ID_PATTERN = /^[A-Za-z0-9_-]{11}$/;
-
-/**
- * Extrae el ID de 11 caracteres desde un ID directo o cualquier URL habitual
- * de YouTube (watch, youtu.be, shorts, embed, live, nocookie).
- */
-export function extractYouTubeId(input: string): string | null {
-  const value = input.trim();
-  if (ID_PATTERN.test(value)) return value;
-
-  try {
-    const url = new URL(value);
-    const host = url.hostname.replace(/^www\./, "");
-
-    if (host === "youtu.be") {
-      const id = url.pathname.slice(1).split("/")[0] ?? "";
-      return ID_PATTERN.test(id) ? id : null;
-    }
-
-    if (host.endsWith("youtube.com") || host.endsWith("youtube-nocookie.com")) {
-      const v = url.searchParams.get("v");
-      if (v && ID_PATTERN.test(v)) return v;
-
-      const [, kind, id] = url.pathname.split("/");
-      if (kind && ["embed", "shorts", "live", "v"].includes(kind) && id && ID_PATTERN.test(id)) {
-        return id;
-      }
-    }
-  } catch {
-    // No es una URL válida
-  }
-  return null;
-}
-
 export type ThumbnailQuality = "maxresdefault" | "sddefault" | "hqdefault" | "mqdefault";
 
 /** Thumbnail principal. `maxresdefault` (1280×720) no existe en todos los videos: usar con fallback. */

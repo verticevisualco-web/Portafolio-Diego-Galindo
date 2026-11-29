@@ -23,7 +23,6 @@ export interface Profile {
   milestones: Milestone[];
   contact: {
     email: string;
-    phone?: string;
     whatsapp?: string;
     availability: string;
     responseTime: string;
