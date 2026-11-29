@@ -74,7 +74,7 @@ export const profile: Profile = {
   },
   socials: [
     { label: "YouTube", href: "https://www.youtube.com/" },
-    { label: "Instagram", href: "https://www.instagram.com/" },
+    { label: "Instagram", href: "https://www.instagram.com/diego.vertice/" },
     { label: "Vimeo", href: "https://vimeo.com/" },
   ],
 };
