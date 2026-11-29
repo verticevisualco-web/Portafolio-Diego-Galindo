@@ -15,6 +15,8 @@ export interface Profile {
   title: string;
   location: string;
   manifesto: string;
+  /** Retrato en /public (p. ej. "/images/retrato.jpg"). Si falta, se muestra un fondo neutro. */
+  portrait?: string;
   bio: string[];
   approach: string[];
   milestones: Milestone[];
@@ -35,6 +37,7 @@ export const profile: Profile = {
   title: "Realizador audiovisual · Director y editor",
   location: "Colombia · Disponible para viajar",
   manifesto: "Historias reales, filmadas con paciencia y montadas con ritmo.",
+  portrait: undefined, // TODO: "/images/retrato.jpg"
   bio: [
     "Soy realizador audiovisual, director y editor. Trabajo entre la cobertura deportiva, la hospitalidad, las piezas de marca y el documental detrás de cámaras.",
     "Me interesa lo que pasa entre una acción y la siguiente: el gesto antes de la salida, el vapor de un café, el silencio de un set antes de «acción». Ahí suele estar la historia.",

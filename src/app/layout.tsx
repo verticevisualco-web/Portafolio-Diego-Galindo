@@ -1,7 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Instrument_Serif, Manrope } from "next/font/google";
-import { Navbar } from "@/components/layout/Navbar";
+import { Instrument_Serif, Plus_Jakarta_Sans } from "next/font/google";
+import { PillNav } from "@/components/layout/PillNav";
 import { Footer } from "@/components/layout/Footer";
 import { profile } from "@/data/profile";
 import { site } from "@/data/site";
@@ -15,9 +15,9 @@ const serif = Instrument_Serif({
   display: "swap",
 });
 
-const sans = Manrope({
+const sans = Plus_Jakarta_Sans({
   subsets: ["latin"],
-  variable: "--font-manrope",
+  variable: "--font-jakarta",
   display: "swap",
 });
 
@@ -50,9 +50,32 @@ export default function RootLayout({ children }: { children: ReactNode }) {
         >
           {site.labels.skipToContent}
         </a>
-        <Navbar brand={profile.shortName} items={site.nav} homeLabel={site.labels.home} />
+        <PillNav
+          brand={profile.shortName}
+          items={site.nav}
+          socials={profile.socials}
+          email={profile.contact.email}
+          contactHref="/contacto"
+          labels={{
+            home: site.labels.home,
+            menu: site.labels.menu,
+            closeMenu: site.labels.close,
+            contact: site.labels.contactTitle,
+          }}
+        />
         <main id="contenido">{children}</main>
-        <Footer name={profile.name} email={profile.contact.email} socials={profile.socials} rights={site.labels.rights} />
+        <Footer
+          name={profile.name}
+          email={profile.contact.email}
+          socials={profile.socials}
+          nav={site.nav}
+          labels={{
+            question: site.labels.footerQuestion,
+            cta: site.labels.contactCta,
+            rights: site.labels.rights,
+            dot: site.labels.footerWordmarkDot,
+          }}
+        />
       </body>
     </html>
   );

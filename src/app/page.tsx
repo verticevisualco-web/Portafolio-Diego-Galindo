@@ -1,10 +1,32 @@
+import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { ShowreelHero } from "@/components/media/ShowreelHero";
-import { ProjectCard } from "@/components/media/ProjectCard";
+import { StackedProjects } from "@/components/media/StackedProjects";
+import { AboutSplit } from "@/components/sections/AboutSplit";
+import { ClientsMarquee } from "@/components/sections/ClientsMarquee";
+import { ServicesTabs } from "@/components/sections/ServicesTabs";
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
+import { clients, metrics } from "@/data/clients";
 import { getFeaturedProjects, getShowreel } from "@/data/projects";
 import { profile } from "@/data/profile";
+import { services } from "@/data/services";
 import { site } from "@/data/site";
+
+function SectionHeader({ eyebrow, title, action }: { eyebrow: string; title: string; action?: ReactNode }) {
+  return (
+    <Reveal
+      as="header"
+      className="mb-12 flex flex-col gap-6 border-b border-line pb-8 md:mb-16 md:flex-row md:items-end md:justify-between"
+    >
+      <div>
+        <p className="eyebrow mb-4">{eyebrow}</p>
+        <h2 className="font-serif text-5xl leading-[1] md:text-7xl">{title}</h2>
+      </div>
+      {action}
+    </Reveal>
+  );
+}
 
 export default function HomePage() {
   const showreel = getShowreel();
@@ -19,43 +41,45 @@ export default function HomePage() {
         name={profile.name}
         title={profile.title}
         manifesto={profile.manifesto}
-        eyebrow={labels.showreel}
-        playLabel={labels.play}
+        location={profile.location}
+        labels={{
+          watch: labels.watchShowreel,
+          close: labels.close,
+          scrollHint: labels.scrollHint,
+          showreel: labels.showreel,
+        }}
       />
 
       <section className="container-editorial mt-28 md:mt-40">
-        <header className="mb-12 flex flex-col gap-4 border-b border-line pb-6 md:mb-16 md:flex-row md:items-end md:justify-between">
-          <div>
-            <p className="eyebrow mb-3">{labels.featured}</p>
-            <h2 className="font-serif text-4xl leading-tight md:text-5xl">{labels.featuredIntro}</h2>
-          </div>
-          <Button href="/proyectos" variant="text">
-            {labels.allProjects}
-          </Button>
-        </header>
-
-        <div className="grid gap-x-8 gap-y-16 md:grid-cols-2">
-          {featured.map((project, i) => (
-            <div key={project.slug} className={i % 2 === 1 ? "md:mt-24" : undefined}>
-              <ProjectCard project={project} />
-            </div>
-          ))}
-        </div>
+        <SectionHeader
+          eyebrow={labels.featured}
+          title={labels.featuredIntro}
+          action={
+            <Button href="/proyectos" variant="text">
+              {labels.allProjects}
+            </Button>
+          }
+        />
+        <StackedProjects projects={featured} viewLabel={labels.viewProject} />
       </section>
 
-      <section className="container-editorial mt-32 md:mt-44">
-        <div className="border-t border-line pt-14 md:grid md:grid-cols-12 md:gap-8">
-          <p className="eyebrow mb-6 md:col-span-3">{labels.about}</p>
-          <div className="md:col-span-9">
-            <p className="font-serif text-3xl leading-snug text-fg md:text-5xl md:leading-[1.15]">
-              {profile.bio[0]}
-            </p>
-            <div className="mt-10 flex flex-wrap gap-4">
-              <Button href="/sobre-mi">{labels.about}</Button>
-              <Button href="/contacto">{labels.contactCta}</Button>
-            </div>
-          </div>
+      <div className="mt-28 border-y border-line md:mt-40">
+        <AboutSplit profile={profile} eyebrow={labels.about} ctaLabel={labels.about} />
+      </div>
+
+      <section className="container-editorial mt-28 md:mt-40">
+        <SectionHeader eyebrow={labels.servicesEyebrow} title={labels.servicesTitle} />
+        <ServicesTabs
+          services={services}
+          labels={{ includes: labels.includes, idealFor: labels.idealFor, tablist: labels.servicesEyebrow }}
+        />
+      </section>
+
+      <section className="mt-28 md:mt-40">
+        <div className="container-editorial">
+          <SectionHeader eyebrow={labels.clientsEyebrow} title={labels.clientsTitle} />
         </div>
+        <ClientsMarquee clients={clients} metrics={metrics} />
       </section>
     </>
   );

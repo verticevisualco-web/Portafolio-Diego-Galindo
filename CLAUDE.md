@@ -33,8 +33,8 @@ Sitio web de portafolio personal de **Diego Fernando**, realizador audiovisual, 
   - `--border-subtle: rgba(244, 241, 234, 0.10)`
   - `--text-primary: #F4F1EA`
   - `--text-secondary: #9E9A93`
-  - `--accent: #C6A972`
-- **Tipografía:** Combinación de fuente Serif editorial para titulares principales y Sans-serif geométrica limpia para textos largos y fichas técnicas (`tabular-nums` en años y duraciones).
+  - `--accent-gold: #C6A972` (champán / bronce suave; con moderación en estados activos, enlaces y detalles clave)
+- **Tipografía:** Instrument Serif (titulares) + Plus Jakarta Sans (cuerpo y metadatos). Combinación de fuente Serif editorial para titulares principales y Sans-serif geométrica limpia para textos largos y fichas técnicas (`tabular-nums` en años y duraciones).
 - **Animaciones:** Sutiles y fluidas (`cubic-bezier(0.22, 1, 0.36, 1)`), sin rebotes ni efectos invasivos.
 
 ## 5. Instrucciones de ejecución inicial
@@ -49,3 +49,6 @@ Cuando inicies el proyecto:
 - Tailwind v4: los tokens se exponen como utilidades en `src/app/globals.css` (`@theme inline`): `bg-bg`, `bg-elevated`, `border-line`, `text-fg`, `text-muted`, `text-accent`, `font-serif`, `font-sans`, `ease-cine`.
 - Textos de interfaz (navegación, etiquetas, botones) viven en `src/data/site.ts`.
 - Los `youtubeId` de `src/data/projects.ts` son marcadores (`PENDIENTE…`): reemplazarlos por los IDs reales. Las imágenes fallidas se ocultan con elegancia (`FallbackImage`).
+- Lenguaje de UI (home): navegación en píldoras flotantes + menú a pantalla completa (`PillNav`), hero a sangre con showreel en capa modal (`ShowreelHero`), proyectos apilados con `position: sticky` (`StackedProjects`), "Sobre mí" en dos columnas (`sections/AboutSplit`), servicios en pestañas (`sections/ServicesTabs`), cinta de marcas + cifras (`sections/ClientsMarquee`) y pie con el nombre a gran escala (`Footer`).
+- Contenido de esas secciones: `src/data/services.ts` y `src/data/clients.ts` (marcas y cifras de ejemplo; reemplazar por las reales). Retrato opcional en `profile.portrait`.
+- Animación al entrar en pantalla: `<Reveal>` (respeta `prefers-reduced-motion`).
