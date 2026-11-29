@@ -92,38 +92,30 @@ export const projects: Project[] = [
     stills: [],
   },
   {
-    slug: "media-maraton-de-la-montana",
-    title: "Kilómetro 21",
-    client: "Media Maratón de la Montaña",
+    // TODO: confirmar lugar, disciplina y entregables reales; los textos son un borrador.
+    slug: "andes-epic-2025",
+    title: "Andes Epic 2025",
+    client: "Andes Epic",
     category: "deporte",
     year: 2025,
-    location: "Medellín, Colombia",
-    youtubeId: "PENDIENTE01",
-    aspectRatio: "16:9",
+    location: "Colombia",
+    youtubeId: "DV-uAJ46oso",
+    aspectRatio: "9:16",
     featured: true,
     isShowreel: false,
-    role: ["Dirección", "Cámara", "Montaje y Color"],
+    role: ["Dirección", "Diseño de contenidos"],
     summary:
-      "Cobertura documental de una media maratón contada desde los últimos corredores en cruzar la meta. Esfuerzo, silencio y comunidad.",
+      "Dirección y diseño de contenidos para la edición 2025 de Andes Epic. Piezas verticales pensadas para redes, con el ritmo y la intensidad de la competencia.",
     narrative: {
       challenge:
-        "El organizador necesitaba una pieza oficial de la carrera que no se quedara en planos de salida y podio. Había una sola oportunidad de rodaje, con 4.000 corredores y luz de amanecer que cambiaba minuto a minuto.",
+        "Traducir la experiencia de la competencia a contenido vertical que funcionara en redes: piezas cortas, claras y con la energía del evento.",
       approach:
-        "Dos cámaras en hombro y una en moto, con ópticas largas para comprimir la multitud y aislar rostros. Seguimos a tres corredores escogidos la víspera. El montaje respira con la cadencia de la respiración y la pisada; el color conserva el frío azul del amanecer y lo deja calentar hacia la llegada.",
-      deliverables: [
-        "Película oficial 16:9 (3:40)",
-        "Teaser 9:16 para redes (0:30)",
-        "Tres retratos verticales de corredores (0:45 c/u)",
-      ],
+        "Dirección del rodaje y diseño de las piezas desde el formato 9:16: encuadres pensados para el teléfono, ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
+      deliverables: ["Pieza vertical 9:16 para redes"],
     },
-    stills: framesFor("PENDIENTE01", "Kilómetro 21"),
-    format: "4K · 16:9 · 50 fps",
-    duration: "03:40",
-    credits: [
-      { role: "Dirección y montaje", name: "Diego Fernando Galindo Noguera" },
-      { role: "Cámara B", name: "Por confirmar" },
-      { role: "Sonido", name: "Por confirmar" },
-    ],
+    stills: framesFor("DV-uAJ46oso", "Andes Epic 2025"),
+    format: "Vertical · 9:16",
+    credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
   {
     slug: "casa-del-mar-hotel",

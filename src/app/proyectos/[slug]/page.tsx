@@ -43,6 +43,7 @@ export default async function ProjectPage({ params }: PageProps) {
 
   const next = getNextProject(slug);
   const { labels } = site;
+  const vertical = project.aspectRatio === "9:16";
 
   const metadata: MetadataItem[] = [
     { label: labels.client, value: project.client },
@@ -140,19 +141,19 @@ export default async function ProjectPage({ params }: PageProps) {
             <h2 className="font-serif text-4xl italic md:text-6xl">{labels.stills}</h2>
             <span className="text-xs tabular-nums text-muted">{String(project.stills.length).padStart(2, "0")}</span>
           </Reveal>
-          <div className="grid gap-4 md:grid-cols-6">
+          <div className={`grid gap-4 ${vertical ? "grid-cols-2 md:grid-cols-3" : "md:grid-cols-6"}`}>
             {project.stills.map((still, i) => (
               <Reveal
                 key={still.src}
                 delay={i * 80}
                 className={`relative overflow-hidden rounded-[1.25rem] border border-line bg-elevated ${
-                  i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
+                  vertical ? "aspect-[9/16]" : i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
                 }`}
               >
                 <FallbackImage
                   sources={[still.src]}
                   alt={still.alt}
-                  sizes={i === 0 ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
+                  sizes={vertical ? "(min-width: 768px) 33vw, 50vw" : i === 0 ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
                   className="object-cover"
                 />
               </Reveal>
