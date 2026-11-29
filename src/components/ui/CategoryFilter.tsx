@@ -6,15 +6,13 @@ import { ProjectCard } from "@/components/media/ProjectCard";
 
 interface CategoryFilterProps {
   projects: Project[];
-  allLabel: string;
-  filterLabel: string;
-  emptyLabel: string;
+  labels: { all: string; filter: string; empty: string; view: string };
 }
 
 type Filter = Category | "all";
 
-/** Filtro limpio por categoría con la cuadrícula de resultados. */
-export function CategoryFilter({ projects, allLabel, filterLabel, emptyLabel }: CategoryFilterProps) {
+/** Filtro por categoría en píldoras + cuadrícula escalonada de resultados. */
+export function CategoryFilter({ projects, labels }: CategoryFilterProps) {
   const [active, setActive] = useState<Filter>("all");
 
   const counts = useMemo(() => {
@@ -25,13 +23,17 @@ export function CategoryFilter({ projects, allLabel, filterLabel, emptyLabel }: 
 
   const visible = active === "all" ? projects : projects.filter((p) => p.category === active);
   const options: { value: Filter; label: string; count: number }[] = [
-    { value: "all", label: allLabel, count: projects.length },
+    { value: "all", label: labels.all, count: projects.length },
     ...categoryOrder.map((c) => ({ value: c, label: categories[c], count: counts.get(c) ?? 0 })),
   ];
 
   return (
     <>
-      <div role="group" aria-label={filterLabel} className="mb-12 flex flex-wrap gap-x-8 gap-y-3 border-b border-line pb-5">
+      <div
+        role="group"
+        aria-label={labels.filter}
+        className="-mx-[var(--gutter)] mb-14 flex gap-2 overflow-x-auto px-[var(--gutter)] pb-2 [scrollbar-width:none] md:mb-20"
+      >
         {options.map((o) => {
           const selected = active === o.value;
           return (
@@ -40,33 +42,27 @@ export function CategoryFilter({ projects, allLabel, filterLabel, emptyLabel }: 
               type="button"
               aria-pressed={selected}
               onClick={() => setActive(o.value)}
-              className={`relative cursor-pointer pb-1 text-sm tracking-wide transition-colors duration-500 ease-cine ${
-                selected ? "text-fg" : "text-muted hover:text-fg"
+              className={`flex shrink-0 cursor-pointer items-center gap-2.5 rounded-full border px-5 py-2.5 text-xs uppercase tracking-[0.16em] transition-colors duration-500 ease-cine ${
+                selected ? "border-accent/60 bg-accent/10 text-fg" : "border-line text-muted hover:text-fg"
               }`}
             >
               {o.label}
-              <sup className="ml-1 text-[0.625rem] tabular-nums text-muted">{o.count}</sup>
-              <span
-                aria-hidden
-                className={`absolute -bottom-[1.3rem] left-0 h-px bg-accent transition-all duration-500 ease-cine ${
-                  selected ? "w-full" : "w-0"
-                }`}
-              />
+              <span className={`tabular-nums ${selected ? "text-accent" : "text-muted"}`}>{o.count}</span>
             </button>
           );
         })}
       </div>
 
       {visible.length === 0 ? (
-        <p className="py-20 text-muted">{emptyLabel}</p>
+        <p className="py-20 text-muted">{labels.empty}</p>
       ) : (
-        <div className="grid gap-x-8 gap-y-14 md:grid-cols-2">
-          {visible.map((p) => (
-            <div key={p.slug} className="reveal">
-              <ProjectCard project={p} />
-            </div>
+        <ul key={active} className="grid gap-x-8 gap-y-16 md:grid-cols-2 md:gap-y-24">
+          {visible.map((p, i) => (
+            <li key={p.slug} className={`reveal ${i % 2 === 1 ? "md:mt-32" : ""}`} style={{ animationDelay: `${i * 80}ms` }}>
+              <ProjectCard project={p} index={i} viewLabel={labels.view} />
+            </li>
           ))}
-        </div>
+        </ul>
       )}
     </>
   );

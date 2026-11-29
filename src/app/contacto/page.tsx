@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
+import { PageHero } from "@/components/layout/PageHero";
 import { Button } from "@/components/ui/Button";
+import { Reveal } from "@/components/ui/Reveal";
 import { profile } from "@/data/profile";
 import { site } from "@/data/site";
 
@@ -13,55 +15,75 @@ export default function ContactPage() {
   const { contact } = profile;
 
   return (
-    <div className="container-editorial pt-[calc(var(--nav-height)+3rem)] md:pt-[calc(var(--nav-height)+5rem)]">
-      <header className="reveal max-w-4xl">
-        <p className="eyebrow mb-5">{labels.contactTitle}</p>
-        <h1 className="font-serif text-5xl leading-[1] tracking-tight md:text-8xl">{labels.contactIntro}</h1>
-      </header>
+    <>
+      <PageHero eyebrow={labels.contactTitle} title={labels.contactHeadline} intro={labels.contactIntro} />
 
-      <section className="mt-16 md:mt-24">
-        <a
-          href={`mailto:${contact.email}`}
-          className="group inline-block font-serif text-3xl text-fg transition-colors duration-500 ease-cine hover:text-accent sm:text-5xl md:text-6xl"
-        >
-          {contact.email}
-          <span className="mt-2 block h-px w-0 bg-accent transition-all duration-700 ease-cine group-hover:w-full" />
-        </a>
-        {contact.whatsapp && (
-          <div className="mt-10">
-            <Button href={contact.whatsapp} external>
+      {/* Correo como protagonista */}
+      <section className="container-editorial mt-16 md:mt-24">
+        <Reveal>
+          <p className="eyebrow mb-6">{labels.contactEmailCta}</p>
+          <a
+            href={`mailto:${contact.email}`}
+            className="group inline-block max-w-full break-words font-serif text-[clamp(2.25rem,8vw,7.5rem)] leading-[1] text-fg transition-colors duration-500 ease-cine hover:text-accent"
+          >
+            {contact.email}
+            <span aria-hidden className="mt-3 block h-px w-full origin-left scale-x-0 bg-accent transition-transform duration-700 ease-cine group-hover:scale-x-100" />
+          </a>
+        </Reveal>
+        <Reveal delay={120} className="mt-10 flex flex-wrap gap-3">
+          <Button href={`mailto:${contact.email}`} external>
+            {labels.contactEmailCta}
+          </Button>
+          {contact.whatsapp && (
+            <Button href={contact.whatsapp} external variant="line">
               {labels.contactWhatsappCta}
             </Button>
-          </div>
-        )}
+          )}
+        </Reveal>
       </section>
 
-      <dl className="mt-24 grid border-t border-line md:mt-32 md:grid-cols-3">
-        <div className="border-b border-line py-8 md:border-b-0 md:pr-8">
-          <dt className="eyebrow mb-3">{labels.contactAvailability}</dt>
-          <dd className="text-fg">{contact.availability}</dd>
-          <dd className="mt-1 text-sm text-muted">{contact.responseTime}</dd>
-        </div>
-        <div className="border-b border-line py-8 md:border-b-0 md:border-l md:px-8">
-          <dt className="eyebrow mb-3">{labels.location}</dt>
-          <dd className="text-fg">{profile.location}</dd>
-        </div>
-        <div className="py-8 md:border-l md:border-line md:pl-8">
-          <dt className="eyebrow mb-3">{labels.contactSocials}</dt>
-          {profile.socials.map((s) => (
-            <dd key={s.href}>
-              <a
-                href={s.href}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="text-fg transition-colors duration-500 ease-cine hover:text-accent"
-              >
-                {s.label}
-              </a>
-            </dd>
-          ))}
-        </div>
-      </dl>
-    </div>
+      {/* Datos en tarjetas */}
+      <section className="container-editorial mt-24 grid gap-4 md:mt-32 md:grid-cols-3">
+        <Reveal className="flex min-h-[14rem] flex-col justify-between gap-8 rounded-[1.25rem] border border-line bg-elevated p-6 md:p-8">
+          <h2 className="eyebrow flex items-center gap-3">
+            <span aria-hidden className="relative flex h-2 w-2">
+              <span className="absolute inset-0 animate-ping rounded-full bg-accent/60" />
+              <span className="relative h-2 w-2 rounded-full bg-accent" />
+            </span>
+            {labels.contactAvailability}
+          </h2>
+          <div>
+            <p className="font-serif text-2xl leading-snug text-fg">{contact.availability}</p>
+            <p className="mt-2 text-sm text-muted">{contact.responseTime}</p>
+          </div>
+        </Reveal>
+
+        <Reveal delay={100} className="flex min-h-[14rem] flex-col justify-between gap-8 rounded-[1.25rem] border border-line bg-elevated p-6 md:p-8">
+          <h2 className="eyebrow">{labels.location}</h2>
+          <p className="font-serif text-2xl leading-snug text-fg">{profile.location}</p>
+        </Reveal>
+
+        <Reveal delay={200} className="flex min-h-[14rem] flex-col justify-between gap-8 rounded-[1.25rem] border border-line bg-elevated p-6 md:p-8">
+          <h2 className="eyebrow">{labels.contactSocials}</h2>
+          <ul>
+            {profile.socials.map((s) => (
+              <li key={s.href} className="border-b border-line last:border-b-0">
+                <a
+                  href={s.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="group flex items-center justify-between py-3 font-serif text-2xl text-fg transition-colors duration-500 ease-cine hover:text-accent"
+                >
+                  {s.label}
+                  <span aria-hidden className="text-base transition-transform duration-500 ease-cine group-hover:-translate-y-0.5 group-hover:translate-x-0.5">
+                    ↗
+                  </span>
+                </a>
+              </li>
+            ))}
+          </ul>
+        </Reveal>
+      </section>
+    </>
   );
 }

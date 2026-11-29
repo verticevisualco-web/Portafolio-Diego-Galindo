@@ -3,11 +3,19 @@ import { site } from "@/data/site";
 
 export default function NotFound() {
   return (
-    <section className="container-editorial flex min-h-[70dvh] flex-col justify-center pt-[var(--nav-height)]">
-      <p className="eyebrow mb-5 tabular-nums">404</p>
-      <h1 className="font-serif text-5xl leading-tight md:text-7xl">{site.labels.notFoundTitle}</h1>
-      <div className="mt-10">
-        <Button href="/">{site.labels.notFoundCta}</Button>
+    <section className="film-grain relative flex min-h-[90svh] items-center overflow-hidden">
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-0 flex items-center justify-center font-serif text-[45vw] italic leading-none text-fg/[0.03] tabular-nums"
+      >
+        404
+      </span>
+      <div className="container-editorial relative">
+        <p className="eyebrow mb-6 tabular-nums">404</p>
+        <h1 className="max-w-3xl font-serif text-6xl italic leading-[0.95] md:text-8xl">{site.labels.notFoundTitle}</h1>
+        <div className="mt-12">
+          <Button href="/">{site.labels.notFoundCta}</Button>
+        </div>
       </div>
     </section>
   );

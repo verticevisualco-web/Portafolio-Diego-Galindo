@@ -49,6 +49,7 @@ Cuando inicies el proyecto:
 - Tailwind v4: los tokens se exponen como utilidades en `src/app/globals.css` (`@theme inline`): `bg-bg`, `bg-elevated`, `border-line`, `text-fg`, `text-muted`, `text-accent`, `font-serif`, `font-sans`, `ease-cine`.
 - Textos de interfaz (navegación, etiquetas, botones) viven en `src/data/site.ts`.
 - Los `youtubeId` de `src/data/projects.ts` son marcadores (`PENDIENTE…`): reemplazarlos por los IDs reales. Las imágenes fallidas se ocultan con elegancia (`FallbackImage`).
-- Lenguaje de UI (home): navegación en píldoras flotantes + menú a pantalla completa (`PillNav`), hero a sangre con showreel en capa modal (`ShowreelHero`), proyectos apilados con `position: sticky` (`StackedProjects`), "Sobre mí" en dos columnas (`sections/AboutSplit`), servicios en pestañas (`sections/ServicesTabs`), cinta de marcas + cifras (`sections/ClientsMarquee`) y pie con el nombre a gran escala (`Footer`).
-- Contenido de esas secciones: `src/data/services.ts` y `src/data/clients.ts` (marcas y cifras de ejemplo; reemplazar por las reales). Retrato opcional en `profile.portrait`.
+- Lenguaje de UI (home): navegación en píldoras flotantes + menú a pantalla completa (`PillNav`), hero a sangre con showreel en capa modal (`ShowreelHero`), proyectos apilados con `position: sticky` (`StackedProjects`), "Sobre mí" en dos columnas (`sections/AboutSplit`), cinta de marcas + cifras (`sections/ClientsMarquee`) y pie con el nombre a gran escala (`Footer`).
+- Contenido de esas secciones: `src/data/clients.ts` (marcas y cifras de ejemplo; reemplazar por las reales). Retrato opcional en `profile.portrait`.
 - Animación al entrar en pantalla: `<Reveal>` (respeta `prefers-reduced-motion`).
+- Páginas interiores: encabezado común `layout/PageHero` (titular en serif itálica), tarjetas `rounded-[1.25rem] border-line bg-elevated`, botón por defecto en píldora con círculo dorado (`ui/Button`, variantes `pill | line | text`).

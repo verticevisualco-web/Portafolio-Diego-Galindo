@@ -6,11 +6,14 @@ import type { Profile } from "@/data/profile";
 interface AboutSplitProps {
   profile: Profile;
   eyebrow: string;
-  ctaLabel: string;
+  /** Si se omite, no se muestra el botón (p. ej. en la propia página Sobre mí). */
+  ctaLabel?: string;
+  /** h1 cuando la sección abre la página. */
+  headingLevel?: "h1" | "h2";
 }
 
 /** Imagen a sangre que queda fija mientras el panel de texto se desliza por encima. */
-export function AboutSplit({ profile, eyebrow, ctaLabel }: AboutSplitProps) {
+export function AboutSplit({ profile, eyebrow, ctaLabel, headingLevel: Heading = "h2" }: AboutSplitProps) {
   return (
     <section className="relative md:grid md:grid-cols-2">
       <div className="film-grain relative h-[70svh] overflow-hidden bg-elevated md:sticky md:top-0 md:h-[100svh]">
@@ -31,7 +34,7 @@ export function AboutSplit({ profile, eyebrow, ctaLabel }: AboutSplitProps) {
         <div className="px-[var(--gutter)] py-24 md:px-16 lg:px-24">
           <Reveal>
             <p className="eyebrow mb-6">{eyebrow}</p>
-            <h2 className="font-serif text-5xl leading-[1] md:text-7xl">{profile.manifesto}</h2>
+            <Heading className="font-serif text-5xl leading-[1] md:text-7xl">{profile.manifesto}</Heading>
           </Reveal>
           <Reveal delay={120} className="mt-10 space-y-5 text-base leading-relaxed text-muted">
             {profile.bio.map((p) => (
@@ -51,9 +54,11 @@ export function AboutSplit({ profile, eyebrow, ctaLabel }: AboutSplitProps) {
               </a>
             ))}
           </Reveal>
-          <Reveal delay={260} className="mt-12">
-            <Button href="/sobre-mi">{ctaLabel}</Button>
-          </Reveal>
+          {ctaLabel && (
+            <Reveal delay={260} className="mt-12">
+              <Button href="/sobre-mi">{ctaLabel}</Button>
+            </Reveal>
+          )}
         </div>
       </div>
     </section>
