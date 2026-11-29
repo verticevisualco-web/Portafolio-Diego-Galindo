@@ -24,12 +24,23 @@ export default function ContactPage() {
           <p className="eyebrow mb-6">{labels.contactEmailCta}</p>
           <a
             href={`mailto:${contact.email}`}
-            className="group inline-block max-w-full break-words font-serif text-[clamp(2.25rem,8vw,7.5rem)] leading-[1] text-fg transition-colors duration-500 ease-cine hover:text-accent"
+            className="group inline-block max-w-full break-all font-serif text-[clamp(1.5rem,5.2vw,5rem)] leading-[1.05] text-fg transition-colors duration-500 ease-cine hover:text-accent"
           >
             {contact.email}
             <span aria-hidden className="mt-3 block h-px w-full origin-left scale-x-0 bg-accent transition-transform duration-700 ease-cine group-hover:scale-x-100" />
           </a>
         </Reveal>
+        {contact.phone && (
+          <Reveal delay={80} className="mt-8">
+            <p className="eyebrow mb-3">{labels.contactPhone}</p>
+            <a
+              href={contact.phone.href}
+              className="font-serif text-3xl tabular-nums text-fg transition-colors duration-500 ease-cine hover:text-accent md:text-4xl"
+            >
+              {contact.phone.display}
+            </a>
+          </Reveal>
+        )}
         <Reveal delay={120} className="mt-10 flex flex-wrap gap-3">
           <Button href={`mailto:${contact.email}`} external>
             {labels.contactEmailCta}

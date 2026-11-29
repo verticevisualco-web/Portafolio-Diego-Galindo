@@ -23,6 +23,7 @@ export interface Profile {
   milestones: Milestone[];
   contact: {
     email: string;
+    phone?: { display: string; href: string };
     whatsapp?: string;
     availability: string;
     responseTime: string;
@@ -30,7 +31,7 @@ export interface Profile {
   socials: SocialLink[];
 }
 
-/* TODO: reemplazar correo, teléfono y enlaces por los datos reales. */
+/* TODO: reemplazar los enlaces de redes por los perfiles reales. */
 export const profile: Profile = {
   name: "Diego Fernando Galindo Noguera",
   nameLines: ["Diego Fernando", "Galindo Noguera"],
@@ -65,8 +66,9 @@ export const profile: Profile = {
     },
   ],
   contact: {
-    email: "hola@tudominio.com",
-    whatsapp: "https://wa.me/570000000000",
+    email: "diego.galindo.filmmaking@gmail.com",
+    phone: { display: "+57 314 330 6173", href: "tel:+573143306173" },
+    whatsapp: "https://wa.me/573143306173",
     availability: "Agenda abierta para proyectos a partir de enero de 2027.",
     responseTime: "Respondo en menos de 48 horas.",
   },

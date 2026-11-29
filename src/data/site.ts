@@ -54,6 +54,7 @@ export const site = {
     contactEmailCta: "Escríbeme",
     contactIntro: "Cuéntame el proyecto: qué quieres contar, para quién y cuándo.",
     contactWhatsappCta: "Escribir por WhatsApp",
+    contactPhone: "Teléfono",
     contactSocials: "Redes",
     contactAvailability: "Disponibilidad",
     contactCta: "Hablemos de tu proyecto",
