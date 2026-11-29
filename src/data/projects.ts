@@ -64,7 +64,7 @@ function framesFor(id: string, title: string): Still[] {
 }
 
 /*
- * IMPORTANTE: los `youtubeId` son marcadores ("PENDIENTE…").
+ * IMPORTANTE: los `youtubeId` "PENDIENTE…" son marcadores (el showreel ya es real).
  * Sustitúyelos por los IDs reales de 11 caracteres de cada video.
  * Para stills de mayor calidad, exporta fotogramas a /public/stills/<slug>/ y
  * reemplaza `framesFor(...)` por rutas locales.
@@ -77,21 +77,19 @@ export const projects: Project[] = [
     category: "marca",
     year: 2026,
     location: "Colombia",
-    youtubeId: "PENDIENTE00",
+    youtubeId: "KmfXTR2MxGo",
     aspectRatio: "16:9",
     featured: false,
     isShowreel: true,
     role: ["Dirección", "Cámara", "Montaje y Color"],
     summary:
-      "Dos minutos de deporte, hospitalidad, marca y rodaje. Un recorrido por el ritmo, la luz y las historias de los últimos tres años.",
+      "Deporte, hospitalidad, marca y rodaje en una sola pieza. Un recorrido por el ritmo, la luz y las historias de los últimos tres años.",
     narrative: {
       challenge: "Condensar trabajos muy distintos en una sola pieza con identidad propia.",
       approach: "Montaje guiado por el sonido y por coincidencias de movimiento entre planos.",
-      deliverables: ["Showreel 16:9 (2:00)"],
+      deliverables: ["Showreel 16:9"],
     },
     stills: [],
-    format: "4K · 16:9",
-    duration: "02:00",
   },
   {
     slug: "media-maraton-de-la-montana",
