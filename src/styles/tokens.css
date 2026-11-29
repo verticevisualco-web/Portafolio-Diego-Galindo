@@ -1,0 +1,25 @@
+/* Sistema de diseño editorial / cinematográfico.
+   Única fuente de verdad para color, tipografía, ritmo y movimiento. */
+:root {
+  /* Paleta */
+  --bg-primary: #0c0c0e;
+  --bg-elevated: #151518;
+  --border-subtle: rgba(244, 241, 234, 0.1);
+  --text-primary: #f4f1ea;
+  --text-secondary: #9e9a93;
+  --accent: #c6a972;
+
+  /* Tipografía (las variables --font-* las inyecta next/font en <html>) */
+  --font-display: var(--font-instrument-serif), "Iowan Old Style", Georgia, serif;
+  --font-body: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+
+  /* Movimiento */
+  --ease-cinematic: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 300ms;
+  --duration-slow: 900ms;
+
+  /* Layout */
+  --gutter: clamp(1.25rem, 4vw, 3rem);
+  --max-width: 88rem;
+  --nav-height: 4.5rem;
+}
