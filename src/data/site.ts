@@ -66,7 +66,7 @@ export const site = {
     close: "Cerrar",
     scrollHint: "Desliza",
     watchShowreel: "Ver showreel",
-    clientsEyebrow: "Marcas y resultados",
+    clientsEyebrow: "Clientes",
     clientsTitle: "Han confiado en mi mirada",
     footerQuestion: "¿Tienes una historia que merece ser contada?",
     footerWordmarkDot: ".",

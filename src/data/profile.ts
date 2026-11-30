@@ -31,7 +31,6 @@ export interface Profile {
   socials: SocialLink[];
 }
 
-/* TODO: reemplazar los enlaces de redes por los perfiles reales. */
 export const profile: Profile = {
   name: "Diego Fernando Galindo Noguera",
   nameLines: ["Diego Fernando", "Galindo Noguera"],
@@ -73,8 +72,6 @@ export const profile: Profile = {
     responseTime: "Respondo en menos de 48 horas.",
   },
   socials: [
-    { label: "YouTube", href: "https://www.youtube.com/" },
     { label: "Instagram", href: "https://www.instagram.com/diego.vertice/" },
-    { label: "Vimeo", href: "https://vimeo.com/" },
   ],
 };

@@ -125,12 +125,12 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    // Datos del hotel según su ficha en Green Apple Travel. TODO: confirmar año.
+    // Datos del hotel según su ficha en Green Apple Travel.
     slug: "turrim-dei-hotel-boutique",
     title: "Turrim Dei",
     client: "Turrim Dei Hotel Boutique",
     category: "hospitality",
-    year: 2025,
+    year: 2026,
     location: "Barbosa, Santander",
     youtubeId: "COHw4DMeBmg",
     aspectRatio: "9:16",
@@ -204,12 +204,12 @@ export const projects: Project[] = [
     credits: [{ role: "Making of", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    // TODO: confirmar año y entregables; los textos son un borrador.
+    // TODO: los textos son un borrador.
     slug: "vertice-visual-promocional",
     title: "Vértice Visual",
     client: "Vértice Visual",
     category: "marca",
-    year: 2025,
+    year: 2026,
     location: "Colombia",
     youtubeId: "eMei9WKMxs8",
     aspectRatio: "9:16",

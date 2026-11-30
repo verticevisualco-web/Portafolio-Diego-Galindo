@@ -9,21 +9,13 @@ export interface Metric {
   label: string;
 }
 
-/* TODO: reemplazar por clientes y cifras reales (o por logos SVG en /public/clients). */
+/* Clientes y proyectos reales. Para usar logos, añadir SVG en /public/clients. */
 export const clients: ClientMark[] = [
-  { name: "Casa del Mar", style: "serif-italic" },
-  { name: "CAFÉ DE ALTURA", style: "sans-bold" },
-  { name: "Media Maratón", style: "serif" },
-  { name: "Ceniza Films", style: "sans" },
-  { name: "Hotel Alcázar", style: "serif-italic" },
-  { name: "RÍO NEGRO FC", style: "sans-bold" },
-  { name: "Mesa Larga", style: "serif" },
-  { name: "Altitud Running", style: "sans" },
+  { name: "Andes Epic", style: "sans-bold" },
+  { name: "Turrim Dei", style: "serif-italic" },
+  { name: "NIDO", style: "sans-bold" },
+  { name: "Vértice Visual", style: "serif" },
 ];
 
-export const metrics: Metric[] = [
-  { value: "120+", label: "Piezas entregadas" },
-  { value: "40", label: "Marcas y clientes" },
-  { value: "6", label: "Años filmando" },
-  { value: "2.1M", label: "Reproducciones" },
-];
+/* Cifras ocultas por ahora: la sección solo aparece si esta lista tiene elementos. */
+export const metrics: Metric[] = [];
