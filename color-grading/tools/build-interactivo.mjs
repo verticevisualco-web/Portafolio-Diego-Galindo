@@ -90,7 +90,6 @@ const html = `<!doctype html>
   .meta .aj { margin-top:8px; font-size:13px; line-height:1.45; }
   .meta .aj span { color:var(--amber); font-weight:700; letter-spacing:.12em; font-size:11px; }
   .meta .aj code { font-family:'JetBrains Mono', monospace; color:#d6d6d6; font-size:12px; }
-  footer { color:var(--muted); font-size:13px; max-width:1280px; margin:0 auto; padding:0 16px 48px; line-height:1.5; }
   :focus-visible { outline:2px solid var(--blue); outline-offset:2px; }
 </style>
 </head>
@@ -105,7 +104,6 @@ const html = `<!doctype html>
   <h2>Los 12 clips · antes / después</h2>
   <div class="grid" id="grid"></div>
 </main>
-<footer>Las imágenes son fotogramas del proyecto en cada etapa y comparten el mismo instante y encuadre. El LOG de los clips RAW sale del proxy de cámara; corrección y grade salen de Premiere. Los clips verticales (C033, C047, C3677) se muestran recortados a 16:9. Los matices por color se midieron píxel a píxel entre la corrección REC.709 y el grade de cada clip héroe.</footer>
 <script>
 const DATA = ${JSON.stringify(data)};
 const IMG = ${JSON.stringify(IMG)};
