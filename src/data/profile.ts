@@ -36,34 +36,20 @@ export const profile: Profile = {
   nameLines: ["Diego Fernando", "Galindo Noguera"],
   title: "Realizador audiovisual · Director y editor",
   location: "Colombia · Disponible para viajar",
-  manifesto: "Historias reales, filmadas con paciencia y montadas con ritmo.",
+  manifesto: "Cubro el detalle. Del rodaje a la estrategia, cada pieza pensada para contar y para llegar.",
   portrait: undefined, // TODO: "/images/retrato.jpg"
   bio: [
-    "Soy realizador audiovisual, director y editor. Trabajo entre la cobertura deportiva, la hospitalidad, las piezas de marca y el documental detrás de cámaras.",
-    "Me interesa lo que pasa entre una acción y la siguiente: el gesto antes de la salida, el vapor de un café, el silencio de un set antes de «acción». Ahí suele estar la historia.",
+    "Soy realizador audiovisual. Cuento con equipo propio para cubrir eventos o levantar una producción de alto nivel, con iluminación que va de línea cine a kits portátiles para creación de contenido.",
+    "Me gusta cubrir el detalle: lo que pasa entre una acción y la siguiente. Edito el audio, hago el montaje y planifico los contenidos para que cada pieza tenga un propósito claro.",
+    "También estudio el tráfico de las cuentas y analizo métricas globales de contenido, apoyándome en inteligencia artificial, para descubrir tendencias antes de que aparezcan.",
   ],
   approach: [
-    "Escucho primero. Cada proyecto empieza por entender qué debe sentir quien lo ve, no por la lista de planos.",
-    "Ruedo con equipos pequeños y luz disponible siempre que se pueda. Así la gente se olvida de la cámara.",
-    "Monto pensando en el sonido. El ritmo se decide en la línea de audio antes que en la imagen.",
+    "Cubro el detalle. Lo que pasa entre una acción y la siguiente suele ser donde está la historia.",
+    "Escalo el equipo al proyecto: de iluminación de línea cine a un kit portátil para creación de contenido, sin perder calidad de imagen.",
+    "Pienso más allá del rodaje: edito el audio, monto, planifico los contenidos y leo las métricas para que cada pieza llegue a quien debe.",
   ],
-  milestones: [
-    {
-      period: "2024 — hoy",
-      title: "Director y editor independiente",
-      detail: "Piezas de marca, hospitalidad y cobertura de eventos deportivos.",
-    },
-    {
-      period: "2022 — 2024",
-      title: "Cámara y montaje en productora",
-      detail: "Contenido para hoteles, restaurantes y marcas de consumo.",
-    },
-    {
-      period: "2020 — 2022",
-      title: "Asistente de cámara y BTS",
-      detail: "Cortometrajes y producciones independientes.",
-    },
-  ],
+  /* Trayectoria oculta hasta tener los datos reales: la sección solo aparece si hay elementos. */
+  milestones: [],
   contact: {
     email: "diego.galindo.filmmaking@gmail.com",
     phone: { display: "+57 314 330 6173", href: "tel:+573143306173" },

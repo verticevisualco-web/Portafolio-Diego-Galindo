@@ -24,6 +24,9 @@ function SectionTitle({ n, label }: { n: string; label: string }) {
 
 export default function AboutPage() {
   const { labels } = site;
+  // Numeración de secciones según las que se muestran.
+  const hasPath = profile.milestones.length > 0;
+  const n = (i: number) => String(i).padStart(2, "0");
 
   return (
     <>
@@ -52,8 +55,9 @@ export default function AboutPage() {
       </section>
 
       {/* Trayectoria */}
+      {hasPath && (
       <section className="container-editorial mt-28 md:mt-40">
-        <SectionTitle n="02" label={labels.aboutPath} />
+        <SectionTitle n={n(2)} label={labels.aboutPath} />
         <ul>
           {profile.milestones.map((m, i) => (
             <Reveal
@@ -71,11 +75,12 @@ export default function AboutPage() {
           ))}
         </ul>
       </section>
+      )}
 
       {/* Equipo */}
       <section className="container-editorial mt-28 md:mt-40">
-        <SectionTitle n="03" label={labels.aboutGear} />
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <SectionTitle n={n(hasPath ? 3 : 2)} label={labels.aboutGear} />
+        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
           {gear.map((g, i) => (
             <Reveal key={g.label} delay={i * 80} className="rounded-[1.25rem] border border-line bg-elevated p-6 md:p-8">
               <h3 className="eyebrow mb-5 text-accent">{g.label}</h3>
@@ -95,7 +100,7 @@ export default function AboutPage() {
       {/* Marcas y cifras */}
       <section className="mt-28 md:mt-40">
         <div className="container-editorial">
-          <SectionTitle n="04" label={labels.clientsEyebrow} />
+          <SectionTitle n={n(hasPath ? 4 : 3)} label={labels.clientsEyebrow} />
         </div>
         <ClientsMarquee clients={clients} metrics={metrics} />
       </section>

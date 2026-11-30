@@ -3,26 +3,26 @@ export interface GearGroup {
   items: string[];
 }
 
-/* TODO: ajustar al equipo real. */
+/* Capacidades según la descripción de Diego. Para listar modelos concretos, añadirlos a cada grupo. */
 export const gear: GearGroup[] = [
   {
-    label: "Cámara",
-    items: ["Cuerpo cine full frame 6K", "Cuerpo B mirrorless 4K", "Grabación en log de 10 bits"],
+    label: "Producción",
+    items: ["Cobertura de eventos", "Producciones de alto nivel", "Equipo propio"],
   },
   {
-    label: "Óptica",
-    items: ["Primes luminosos 24 · 35 · 50 · 85 mm", "Zoom tele 70–200 mm para deporte", "Filtros ND variables y difusión"],
-  },
-  {
-    label: "Soporte y movimiento",
-    items: ["Estabilizador de tres ejes", "Slider y trípode fluido", "Rig de hombro"],
-  },
-  {
-    label: "Luz y sonido",
-    items: ["LED bicolor con softbox", "Micrófono shotgun y lavalier inalámbrico", "Grabadora de campo de 32 bits"],
+    label: "Iluminación",
+    items: ["Línea cine para producción", "Kits portátiles para creación de contenido"],
   },
   {
     label: "Postproducción",
-    items: ["Montaje y color en DaVinci Resolve / Premiere Pro", "Corrección y etalonaje en ACES", "Mezcla de sonido estéreo"],
+    items: ["Montaje", "Edición de audio"],
+  },
+  {
+    label: "Contenido y estrategia",
+    items: [
+      "Planificación de contenidos",
+      "Estudio de tráfico de cuentas",
+      "Análisis de métricas globales y tendencias, con apoyo de IA",
+    ],
   },
 ];

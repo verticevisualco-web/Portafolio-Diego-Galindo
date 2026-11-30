@@ -9,7 +9,7 @@ export const site = {
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
   title: `${profile.name} · Realizador audiovisual`,
   description:
-    `Portafolio de ${profile.name}: dirección, cámara y montaje para deporte, hospitalidad, marcas y documental detrás de cámaras.`,
+    `Portafolio de ${profile.name}: realización audiovisual, cobertura de eventos, montaje, edición de audio y planificación de contenidos para deporte, hospitalidad, marcas y making of.`,
   locale: "es_CO",
   nav: [
     { label: "Inicio", href: "/" },
@@ -48,7 +48,7 @@ export const site = {
     about: "Sobre mí",
     aboutApproach: "Cómo trabajo",
     aboutPath: "Trayectoria",
-    aboutGear: "Equipo",
+    aboutGear: "Equipo y capacidades",
     contactTitle: "Contacto",
     contactHeadline: "Hablemos.",
     contactEmailCta: "Escríbeme",
