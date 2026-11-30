@@ -129,8 +129,8 @@ export const projects: Project[] = [
     credits: [
       { role: "Dirección, diseño de contenidos, fotografía y video", name: "Diego Fernando Galindo Noguera" },
       { role: "Fotografía", name: "Jaider Bohada" },
-      { role: "Fotografía", name: "Juan David Pinzon" },
-      { role: "Edición y asistencia", name: "Carlos Gonzáles" },
+      { role: "Fotografía", name: "Juan David Pinzón" },
+      { role: "Edición y asistencia", name: "Carlos González" },
     ],
   },
   {
