@@ -163,7 +163,12 @@ export const projects: Project[] = [
         "Cámara cercana al grupo, sin puesta en escena, alternando con planos abiertos del páramo. El montaje sigue el ritmo del camino y deja respirar el paisaje.",
       deliverables: ["Teaser 16:9"],
     },
-    stills: [],
+    stills: [
+      { src: "/stills/paramo-de-santurban-2025/02.jpg", alt: "Páramo de Santurbán: laguna entre rocas y niebla" },
+      { src: "/stills/paramo-de-santurban-2025/01.jpg", alt: "Páramo de Santurbán: una viajera sentada sobre una roca entre la niebla" },
+      { src: "/stills/paramo-de-santurban-2025/03.jpg", alt: "Páramo de Santurbán: un viajero de pie sobre una gran roca, con nubes de fondo" },
+    ],
+    poster: "/stills/paramo-de-santurban-2025/01.jpg",
     format: "16:9",
     credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
