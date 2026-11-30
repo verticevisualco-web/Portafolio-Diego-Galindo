@@ -250,6 +250,8 @@ export const projects: Project[] = [
       deliverables: ["Video promocional 9:16", "Dos piezas de contenido 9:16 para redes"],
     },
     stills: [],
+    // Rombo del logo de la marca sobre carbón (#151518) como portada y tarjeta; sin galería por decisión de Diego.
+    poster: "/stills/vertice-visual-promocional/marca.jpg",
     format: "Vertical · 9:16",
     extraVideos: [
       { youtubeId: "mBpFdE2b6LA", aspectRatio: "9:16", title: "Vértice Visual · Contenido 1" },
