@@ -115,8 +115,13 @@ export const projects: Project[] = [
     },
     stills: [
       { src: "/stills/andes-epic-2025/05.jpg", alt: "Andes Epic: ciclista bajo la lluvia llegando a la meta", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/09.jpg", alt: "Andes Epic: ciclista sonriendo bajo la lluvia en la recta final", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/08.jpg", alt: "Andes Epic: corredor con casco naranja junto a su bicicleta embarrada", orientation: "vertical" },
       { src: "/stills/andes-epic-2025/04.jpg", alt: "Andes Epic: corredor con el maillot de la carrera bajo la lluvia", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/10.jpg", alt: "Andes Epic: ciclista avanzando por la calle mojada", orientation: "vertical" },
       { src: "/stills/andes-epic-2025/01.jpg", alt: "Andes Epic: bicicletas y corredores cubiertos de barro", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/06.jpg", alt: "Andes Epic: bicicletas embarradas sobre el vehículo oficial de la carrera", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/07.jpg", alt: "Andes Epic: corredores sonrientes en el vehículo autorizado", orientation: "vertical" },
       { src: "/stills/andes-epic-2025/02.jpg", alt: "Andes Epic: organizadores revisando planillas junto a la meta", orientation: "vertical" },
       { src: "/stills/andes-epic-2025/03.jpg", alt: "Andes Epic: pendón «La carrera de Colombia» sobre la recta de llegada", orientation: "vertical" },
     ],
