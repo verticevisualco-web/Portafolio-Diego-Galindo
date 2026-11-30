@@ -50,6 +50,11 @@ export const profile: Profile = {
   ],
   milestones: [
     {
+      period: "2025 — hoy",
+      title: "Realizador audiovisual independiente · Vértice Visual",
+      detail: "Cobertura de eventos, hospitalidad, piezas de marca y making of.",
+    },
+    {
       period: "2024",
       title: "Prácticas profesionales · Sancho BBDO",
       detail: "Área de research, como editor de video e investigador.",
