@@ -1,0 +1,38 @@
+{
+  "version": "v2 (regrade 2026-11-30)",
+  "proyecto": "J:\\unboxing\\color edit.prproj",
+  "objetivo": "Acercarse a la referencia J:\\Sequence 01.mp4: low-key (luma media ~70-100), balance neutro-calido, altas que llegan arriba, negros densos, vineta marcada",
+  "cambio_vs_v1": "v1 quedo frio (temperatura -8) y brillante. v2 baja exposicion, sube blancos, invierte temperatura a calido y anade tinte magenta para quitar la dominante verde del RAW/S-Log.",
+  "comun": {"Contrast": 100, "Blacks": -100, "Highlights": -15, "Shadows": -10, "Whites": 70, "Vibrance": 30, "Vignette": -1.2},
+  "camaras": [
+    {
+      "grupo": "iPhone ProRes RAW - Lago", "secuencia": "GRADE_RAW_A001",
+      "base": {"Exposure": -0.15, "Temperature": 22, "Tint": 10, "Saturation": 125},
+      "clips": {
+        "C029": {},
+        "C033": {},
+        "C047": {"Exposure": 0.4, "Highlights": -60, "Shadows": 60, "Blacks": -50, "nota": "contraluz al sol"}
+      }
+    },
+    {
+      "grupo": "iPhone Apple Log - Barichara", "secuencia": "GRADE_IPHONE_BARICHARA",
+      "base": {"Exposure": -0.2, "Temperature": 6, "Tint": 4, "Saturation": 120},
+      "clips": {
+        "FGTF9607": {"Temperature": 0, "nota": "piedra muy naranja"},
+        "GAOD3171": {"Exposure": 0.15, "Highlights": -30, "Shadows": 25, "Whites": 60, "nota": "farol a contraluz"},
+        "HLQR7670": {}, "MIJY2654": {}, "VWYW8334": {},
+        "JFSL6432": {"Temperature": -8, "Tint": 0, "nota": "interior con luz calida"}
+      }
+    },
+    {
+      "grupo": "Sony 4K S-Log - Paramo", "secuencia": "GRADE_SONY_PARAMO",
+      "base": {"Exposure": 0.15, "Shadows": 10, "Temperature": 45, "Tint": 2, "Saturation": 130},
+      "clips": {
+        "C3677": {"nota": "vertical, pillarbox de origen"},
+        "C3698": {},
+        "C3710": {"Exposure": 0.25, "Shadows": 15}
+      },
+      "nota": "Clips nuevos en el proyecto (reemplazan C3680/C3694/C3714). El S-Log de esta camara tiene dominante fria fuerte."
+    }
+  ]
+}

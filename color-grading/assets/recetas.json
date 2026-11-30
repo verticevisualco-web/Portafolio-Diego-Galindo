@@ -1,0 +1,132 @@
+{
+  "version": "v2",
+  "proyecto": "J:\\unboxing\\color edit.prproj",
+  "referencia": "J:\\Sequence 01.mp4 (low-key, balance neutro-calido, altas que llegan arriba, negros densos)",
+  "herramienta": "Lumetri Color en Premiere Pro (Basic Correction + Creative + Vignette)",
+  "etapas": {
+    "1_log": "Material original de camara, plano y desaturado",
+    "2_correccion": "Correccion tecnica (equivalente REC.709): Exposure, Contrast, Highlights, Shadows, Whites, Blacks",
+    "3_grade": "Look creativo: Temperature, Tint, Saturation, Vibrance, Vignette"
+  },
+  "camaras": [
+    {
+      "grupo": "iPhone 17 Pro Max ProRes RAW (Blackmagic Cam) - Lago",
+      "secuencia": "GRADE_RAW_A001",
+      "clips": [
+        "C029",
+        "C033",
+        "C047"
+      ],
+      "heroe": "C029",
+      "receta": {
+        "Exposure": -0.15,
+        "Contrast": 100,
+        "Highlights": -15,
+        "Shadows": -10,
+        "Whites": 70,
+        "Blacks": -100,
+        "Temperature": 22,
+        "Tint": 10,
+        "Saturation": 125,
+        "Vibrance": 30,
+        "Vignette": -1.2
+      },
+      "ajustes_por_clip": {
+        "C047": {
+          "Exposure": 0.4,
+          "Highlights": -60,
+          "Shadows": 60,
+          "Blacks": -50,
+          "nota": "contraluz al sol, se abre el primer plano"
+        }
+      },
+      "intencion": "Calentar el atardecer del lago y quitar la dominante verde del ProRes RAW sin ensuciar la piel.",
+      "partida": "ProRes RAW decodificado en Premiere con el perfil de cámara; imagen plana, verdosa y con negros lavados."
+    },
+    {
+      "grupo": "iPhone 17 Pro Max Apple Log - Barichara",
+      "secuencia": "GRADE_IPHONE_BARICHARA",
+      "clips": [
+        "FGTF9607",
+        "GAOD3171",
+        "HLQR7670",
+        "JFSL6432",
+        "MIJY2654",
+        "VWYW8334"
+      ],
+      "heroe": "HLQR7670",
+      "receta": {
+        "Exposure": -0.2,
+        "Contrast": 100,
+        "Highlights": -15,
+        "Shadows": -10,
+        "Whites": 70,
+        "Blacks": -100,
+        "Temperature": 6,
+        "Tint": 4,
+        "Saturation": 120,
+        "Vibrance": 30,
+        "Vignette": -1.2
+      },
+      "ajustes_por_clip": {
+        "FGTF9607": {
+          "Temperature": 0,
+          "nota": "la piedra se iba a naranja"
+        },
+        "GAOD3171": {
+          "Exposure": 0.15,
+          "Highlights": -30,
+          "Shadows": 25,
+          "Whites": 60,
+          "nota": "farol a contraluz del cielo"
+        },
+        "JFSL6432": {
+          "Temperature": -8,
+          "Tint": 0,
+          "nota": "interior con luz calida"
+        }
+      },
+      "intencion": "Piedra y tejas cálidas pero creíbles, cielo azul limpio y piel natural en las calles de Barichara.",
+      "partida": "Apple Log: muy plano, negros en gris medio y colores apagados; base neutra, casi sin dominante."
+    },
+    {
+      "grupo": "Sony 4K S-Log - Paramo",
+      "secuencia": "GRADE_SONY_PARAMO",
+      "clips": [
+        "C3677",
+        "C3698",
+        "C3710"
+      ],
+      "heroe": "C3698",
+      "receta": {
+        "Exposure": 0.15,
+        "Contrast": 100,
+        "Highlights": -15,
+        "Shadows": 10,
+        "Whites": 70,
+        "Blacks": -100,
+        "Temperature": 45,
+        "Tint": 2,
+        "Saturation": 130,
+        "Vibrance": 30,
+        "Vignette": -1.2
+      },
+      "ajustes_por_clip": {
+        "C3710": {
+          "Exposure": 0.25,
+          "Shadows": 15,
+          "nota": "ladera en sombra"
+        }
+      },
+      "intencion": "Romper el frío del S-Log del páramo: agua y cielo hacia un cian más profundo, vegetación hacia ocre.",
+      "partida": "S-Log de la Sony: dominante azul-cian fuerte, bajo contraste y vegetación verde-azulada."
+    }
+  ],
+  "archivos": "<CLIP>_log.jpg, <CLIP>_mid.jpg (solo heroes), <CLIP>_grade.jpg. v1 archivada en assets/v1.",
+  "no_usado": "Curvas RGB, curvas de tono/saturación, ruedas de color, HSL secundaria, Look/LUT, Faded Film y Sharpen en neutro (comprobado en Lumetri).",
+  "vineta_detalle": {
+    "Midpoint": 50,
+    "Roundness": 0,
+    "Feather": 50
+  }
+}

@@ -1,0 +1,161 @@
+{
+ "C029": {
+  "global": {
+   "sat": 4,
+   "luz": -2.8
+  },
+  "familias": [
+   {
+    "familia": "Rojos",
+    "area": 7.0,
+    "giro": 1.5,
+    "sat": 17,
+    "luz": 2.0,
+    "hue_desde": 13,
+    "hue_hasta": 15
+   },
+   {
+    "familia": "Naranjas / piel",
+    "area": 4.2,
+    "giro": 0.2,
+    "sat": 19,
+    "luz": 2.0,
+    "hue_desde": 17,
+    "hue_hasta": 17
+   },
+   {
+    "familia": "Amarillos",
+    "area": 2.7,
+    "giro": -27.1,
+    "sat": 165,
+    "luz": -6.3,
+    "hue_desde": 60,
+    "hue_hasta": 35
+   },
+   {
+    "familia": "Verdes",
+    "area": 7.1,
+    "giro": -44.3,
+    "sat": 60,
+    "luz": -1.1,
+    "hue_desde": 86,
+    "hue_hasta": 42
+   },
+   {
+    "familia": "Cian",
+    "area": 41.7,
+    "giro": -6.6,
+    "sat": -18,
+    "luz": -4.8,
+    "hue_desde": 183,
+    "hue_hasta": 175
+   },
+   {
+    "familia": "Azules",
+    "area": 13.0,
+    "giro": 0.2,
+    "sat": 3,
+    "luz": -4.2,
+    "hue_desde": 212,
+    "hue_hasta": 218
+   }
+  ]
+ },
+ "HLQR7670": {
+  "global": {
+   "sat": 20,
+   "luz": -1.6
+  },
+  "familias": [
+   {
+    "familia": "Rojos",
+    "area": 3.5,
+    "giro": 1.2,
+    "sat": 14,
+    "luz": -1.4,
+    "hue_desde": 11,
+    "hue_hasta": 12
+   },
+   {
+    "familia": "Naranjas / piel",
+    "area": 36.9,
+    "giro": 0.9,
+    "sat": 22,
+    "luz": -0.1,
+    "hue_desde": 25,
+    "hue_hasta": 26
+   },
+   {
+    "familia": "Amarillos",
+    "area": 8.4,
+    "giro": -2.9,
+    "sat": 17,
+    "luz": -1.0,
+    "hue_desde": 60,
+    "hue_hasta": 57
+   },
+   {
+    "familia": "Verdes",
+    "area": 7.1,
+    "giro": -4.3,
+    "sat": 16,
+    "luz": -2.9,
+    "hue_desde": 85,
+    "hue_hasta": 77
+   },
+   {
+    "familia": "Cian",
+    "area": 3.0,
+    "giro": 10.7,
+    "sat": 11,
+    "luz": -2.4,
+    "hue_desde": 198,
+    "hue_hasta": 208
+   },
+   {
+    "familia": "Azules",
+    "area": 14.5,
+    "giro": 0.2,
+    "sat": 30,
+    "luz": -3.7,
+    "hue_desde": 208,
+    "hue_hasta": 208
+   }
+  ]
+ },
+ "C3698": {
+  "global": {
+   "sat": -6,
+   "luz": -6.3
+  },
+  "familias": [
+   {
+    "familia": "Verdes",
+    "area": 4.5,
+    "giro": -28.7,
+    "sat": 35,
+    "luz": -3.4,
+    "hue_desde": 135,
+    "hue_hasta": 93
+   },
+   {
+    "familia": "Cian",
+    "area": 41.3,
+    "giro": -12.4,
+    "sat": 2,
+    "luz": -2.8,
+    "hue_desde": 191,
+    "hue_hasta": 177
+   },
+   {
+    "familia": "Azules",
+    "area": 24.5,
+    "giro": -10.1,
+    "sat": -7,
+    "luz": -8.8,
+    "hue_desde": 204,
+    "hue_hasta": 194
+   }
+  ]
+ }
+}
