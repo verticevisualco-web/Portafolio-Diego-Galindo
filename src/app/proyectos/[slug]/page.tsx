@@ -45,6 +45,14 @@ export default async function ProjectPage({ params }: PageProps) {
   const { labels } = site;
   const vertical = project.aspectRatio === "9:16";
   const verticalStills = project.stills.length > 0 && project.stills.every((s) => s.orientation === "vertical");
+  // Fotos verticales: filas completas de 5 o 4 en escritorio cuando el número lo permite; si no, tres columnas.
+  const count = project.stills.length;
+  const verticalGrid =
+    count % 5 === 0
+      ? "grid-cols-2 md:grid-cols-5"
+      : count % 4 === 0
+        ? "grid-cols-2 md:grid-cols-4"
+        : "grid-cols-2 md:grid-cols-3";
   // En videos verticales el reproductor usa la miniatura vertical de YouTube (el póster suele ser horizontal).
   const playerPoster = vertical ? undefined : project.poster;
   const videos = [
@@ -170,13 +178,13 @@ export default async function ProjectPage({ params }: PageProps) {
             <h2 className="font-serif text-4xl italic md:text-6xl">{labels.stills}</h2>
             <span className="text-xs tabular-nums text-muted">{String(project.stills.length).padStart(2, "0")}</span>
           </Reveal>
-          <div className={`grid gap-4 ${verticalStills ? "grid-cols-2 md:grid-cols-3" : "md:grid-cols-6"}`}>
+          <div className={`grid gap-4 ${verticalStills ? verticalGrid : "md:grid-cols-6"}`}>
             {project.stills.map((still, i) => (
               <Reveal
                 key={still.src}
                 delay={i * 80}
                 className={`relative overflow-hidden rounded-[1.25rem] border border-line bg-elevated ${
-                  verticalStills ? "aspect-[9/16]" : i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
+                  verticalStills ? "aspect-[3/4]" : i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
                 }`}
               >
                 <FallbackImage

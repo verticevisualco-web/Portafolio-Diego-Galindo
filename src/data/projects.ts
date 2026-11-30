@@ -105,15 +105,22 @@ export const projects: Project[] = [
     isShowreel: false,
     role: ["Dirección", "Diseño de contenidos"],
     summary:
-      "Dirección y diseño de contenidos para la edición 2025 de Andes Epic. Piezas verticales pensadas para redes, con el ritmo y la intensidad de la competencia.",
+      "Dirección y diseño de contenidos para Andes Epic 2025, carrera de ciclismo de montaña. Piezas verticales para redes, con la lluvia, el barro y la intensidad de la competencia.",
     narrative: {
       challenge:
-        "Traducir la experiencia de la competencia a contenido vertical que funcionara en redes: piezas cortas, claras y con la energía del evento.",
+        "Andes Epic se presenta como «la carrera de Colombia». El reto era traducir una jornada de ciclismo de montaña, bajo la lluvia y entre el barro, a contenido vertical para redes: piezas cortas, claras y con la energía del evento.",
       approach:
-        "Dirección del rodaje y diseño de las piezas desde el formato 9:16: encuadres pensados para el teléfono, ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
-      deliverables: ["Pieza vertical 9:16 para redes"],
+        "Dirección del rodaje y diseño de las piezas desde el formato 9:16. Atención al detalle: el barro en las bicicletas, el esfuerzo en la llegada, la organización detrás de la meta. Ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
+      deliverables: ["Pieza vertical 9:16 para redes", "Fotografía del evento"],
     },
-    stills: [],
+    stills: [
+      { src: "/stills/andes-epic-2025/05.jpg", alt: "Andes Epic: ciclista bajo la lluvia llegando a la meta", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/04.jpg", alt: "Andes Epic: corredor con el maillot de la carrera bajo la lluvia", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/01.jpg", alt: "Andes Epic: bicicletas y corredores cubiertos de barro", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/02.jpg", alt: "Andes Epic: organizadores revisando planillas junto a la meta", orientation: "vertical" },
+      { src: "/stills/andes-epic-2025/03.jpg", alt: "Andes Epic: pendón «La carrera de Colombia» sobre la recta de llegada", orientation: "vertical" },
+    ],
+    poster: "/stills/andes-epic-2025/03.jpg",
     format: "Vertical · 9:16",
     credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
