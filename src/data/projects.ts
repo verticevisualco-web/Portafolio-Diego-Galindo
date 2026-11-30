@@ -177,6 +177,32 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
   {
+    // TODO: confirmar qué es NIDO (cortometraje, videoclip…), lugar, entregables y equipo; los textos son un borrador.
+    slug: "nido-making-of-2025",
+    title: "NIDO · Making of",
+    client: "NIDO",
+    category: "cine-bts",
+    year: 2025,
+    location: "Colombia",
+    youtubeId: "uWYFUGiUw_0",
+    aspectRatio: "16:9",
+    featured: true,
+    isShowreel: false,
+    role: ["Making of"],
+    summary:
+      "Making of de NIDO. El trabajo del equipo detrás de cámaras, registrado durante el rodaje.",
+    narrative: {
+      challenge:
+        "Registrar el proceso de producción de NIDO sin interferir con el rodaje, y convertirlo en una pieza con identidad propia.",
+      approach:
+        "Cámara discreta y siempre fuera del eje de la cámara principal, atenta a los momentos de preparación, conversación y espera que no se ven en la pieza final.",
+      deliverables: ["Making of 16:9"],
+    },
+    stills: framesFor("uWYFUGiUw_0", "NIDO, making of"),
+    format: "16:9",
+    credits: [{ role: "Making of", name: "Diego Fernando Galindo Noguera" }],
+  },
+  {
     slug: "origen-cafe-de-altura",
     title: "Origen",
     client: "Café de Altura",
