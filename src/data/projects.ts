@@ -126,7 +126,12 @@ export const projects: Project[] = [
     ],
     poster: "/stills/andes-epic-2025/03.jpg",
     format: "Vertical · 9:16",
-    credits: [{ role: "Dirección, diseño de contenidos, fotografía y video", name: "Diego Fernando Galindo Noguera" }],
+    credits: [
+      { role: "Dirección, diseño de contenidos, fotografía y video", name: "Diego Fernando Galindo Noguera" },
+      { role: "Fotografía", name: "Jaider Bohada" },
+      { role: "Fotografía", name: "Juan David Pinzon" },
+      { role: "Edición y asistencia", name: "Carlos Gonzáles" },
+    ],
   },
   {
     // Datos del hotel según su ficha en Green Apple Travel.
