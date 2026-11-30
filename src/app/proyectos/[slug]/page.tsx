@@ -44,6 +44,9 @@ export default async function ProjectPage({ params }: PageProps) {
   const next = getNextProject(slug);
   const { labels } = site;
   const vertical = project.aspectRatio === "9:16";
+  const verticalStills = project.stills.length > 0 && project.stills.every((s) => s.orientation === "vertical");
+  // En videos verticales el reproductor usa la miniatura vertical de YouTube (el póster suele ser horizontal).
+  const playerPoster = vertical ? undefined : project.poster;
   const videos = [
     { youtubeId: project.youtubeId, aspectRatio: project.aspectRatio, title: project.title },
     ...(project.extraVideos ?? []),
@@ -94,7 +97,7 @@ export default async function ProjectPage({ params }: PageProps) {
               id={project.youtubeId}
               title={project.title}
               aspectRatio={project.aspectRatio}
-              poster={project.poster}
+              poster={playerPoster}
               playLabel={labels.play}
               className="rounded-[1.25rem] border border-line"
             />
@@ -111,7 +114,7 @@ export default async function ProjectPage({ params }: PageProps) {
                   id={v.youtubeId}
                   title={v.title}
                   aspectRatio={v.aspectRatio}
-                  poster={i === 0 ? project.poster : undefined}
+                  poster={i === 0 ? playerPoster : undefined}
                   playLabel={labels.play}
                   sizes="(min-width: 768px) 33vw, 50vw"
                   className="rounded-[1.25rem] border border-line"
@@ -167,19 +170,19 @@ export default async function ProjectPage({ params }: PageProps) {
             <h2 className="font-serif text-4xl italic md:text-6xl">{labels.stills}</h2>
             <span className="text-xs tabular-nums text-muted">{String(project.stills.length).padStart(2, "0")}</span>
           </Reveal>
-          <div className={`grid gap-4 ${vertical ? "grid-cols-2 md:grid-cols-3" : "md:grid-cols-6"}`}>
+          <div className={`grid gap-4 ${verticalStills ? "grid-cols-2 md:grid-cols-3" : "md:grid-cols-6"}`}>
             {project.stills.map((still, i) => (
               <Reveal
                 key={still.src}
                 delay={i * 80}
                 className={`relative overflow-hidden rounded-[1.25rem] border border-line bg-elevated ${
-                  vertical ? "aspect-[9/16]" : i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
+                  verticalStills ? "aspect-[9/16]" : i === 0 ? "aspect-video md:col-span-6" : "aspect-[4/3] md:col-span-3"
                 }`}
               >
                 <FallbackImage
                   sources={[still.src]}
                   alt={still.alt}
-                  sizes={vertical ? "(min-width: 768px) 33vw, 50vw" : i === 0 ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
+                  sizes={verticalStills ? "(min-width: 768px) 33vw, 50vw" : i === 0 ? "100vw" : "(min-width: 768px) 50vw, 100vw"}
                   className="object-cover"
                 />
               </Reveal>

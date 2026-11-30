@@ -4,6 +4,8 @@ export type AspectRatio = "16:9" | "9:16" | "4:5";
 export interface Still {
   src: string;
   alt: string;
+  /** Orientación de la foto; por defecto horizontal. Define el diseño de la galería. */
+  orientation?: "horizontal" | "vertical";
 }
 
 export interface Credit {
@@ -46,7 +48,8 @@ export interface Project {
   format?: string;
   duration?: string;
   credits?: Credit[];
-  /** Poster local opcional en /public (prioridad sobre el thumbnail de YouTube). */
+  /** Poster local opcional en /public (prioridad sobre el thumbnail de YouTube en portada y
+   *  tarjetas; en videos verticales el reproductor sigue usando la miniatura vertical de YouTube). */
   poster?: string;
   /** Videos adicionales del mismo proyecto (cada uno con su propio facade). */
   extraVideos?: ExtraVideo[];
@@ -136,7 +139,12 @@ export const projects: Project[] = [
         "Rodaje nativo en 9:16, con movimientos suaves y planos de detalle que siguen la luz de las habitaciones, el bar y el restaurante. Dirección, cámara, montaje y color de principio a fin.",
       deliverables: ["Dos piezas verticales 9:16 para redes"],
     },
-    stills: [],
+    stills: [
+      { src: "/stills/turrim-dei-hotel-boutique/03.jpg", alt: "Turrim Dei: habitación con cama doble, tonos turquesa y luz natural" },
+      { src: "/stills/turrim-dei-hotel-boutique/01.jpg", alt: "Turrim Dei: recepción del hotel con el logo en la pared" },
+      { src: "/stills/turrim-dei-hotel-boutique/02.jpg", alt: "Turrim Dei: habitación con panel de madera y cortinas" },
+    ],
+    poster: "/stills/turrim-dei-hotel-boutique/01.jpg",
     format: "Vertical · 9:16",
     extraVideos: [{ youtubeId: "EZQbeTaSy4g", aspectRatio: "9:16", title: "Turrim Dei · Pieza 2" }],
     credits: [{ role: "Dirección, cámara, montaje y color", name: "Diego Fernando Galindo Noguera" }],
