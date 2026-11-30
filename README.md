@@ -13,7 +13,7 @@ Todo el contenido vive en `src/data/`:
 
 | Archivo | Contenido |
 |---|---|
-| `projects.ts` | Showreel y casos de estudio (reemplazar los `youtubeId` `PENDIENTE…` por los IDs reales) |
+| `projects.ts` | Showreel y casos de estudio (un proyecto puede tener varios videos con `extraVideos`) |
 | `profile.ts` | Nombre, bio, manifiesto, retrato (`portrait`), trayectoria, contacto y redes |
 | `clients.ts` | Marcas de la cinta y cifras (de ejemplo; reemplazar por las reales) |
 | `gear.ts` | Equipo técnico |

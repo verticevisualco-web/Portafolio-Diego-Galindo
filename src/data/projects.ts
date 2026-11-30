@@ -72,8 +72,7 @@ function framesFor(id: string, title: string): Still[] {
 }
 
 /*
- * IMPORTANTE: los `youtubeId` "PENDIENTE…" son marcadores (el showreel ya es real).
- * Sustitúyelos por los IDs reales de 11 caracteres de cada video.
+ * Todos los proyectos usan videos reales de YouTube.
  * Para stills de mayor calidad, exporta fotogramas a /public/stills/<slug>/ y
  * reemplaza `framesFor(...)` por rutas locales.
  */
@@ -205,37 +204,34 @@ export const projects: Project[] = [
     credits: [{ role: "Making of", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    slug: "origen-cafe-de-altura",
-    title: "Origen",
-    client: "Café de Altura",
+    // TODO: confirmar año y entregables; los textos son un borrador.
+    slug: "vertice-visual-promocional",
+    title: "Vértice Visual",
+    client: "Vértice Visual",
     category: "marca",
-    year: 2024,
-    location: "Salento, Quindío",
-    youtubeId: "PENDIENTE04",
-    aspectRatio: "4:5",
+    year: 2025,
+    location: "Colombia",
+    youtubeId: "eMei9WKMxs8",
+    aspectRatio: "9:16",
     featured: true,
     isShowreel: false,
-    role: ["Dirección", "Guion", "Montaje y Color"],
+    role: ["Dirección", "Cámara", "Montaje y Color"],
     summary:
-      "Pieza de marca para una tostadora de café de especialidad: del cafetal a la taza, contada a través de las manos de una familia productora.",
+      "Video promocional de Vértice Visual, mi marca de producción audiovisual, y otras piezas de contenido vertical para redes.",
     narrative: {
       challenge:
-        "La marca lanzaba una línea de origen único y necesitaba una historia que justificara el precio sin hablar de precio, en un formato pensado para feed.",
+        "Presentar Vértice Visual con una pieza corta que mostrara en pocos segundos la forma de filmar y de contar de la marca.",
       approach:
-        "Guion construido sobre tres gestos: recoger, secar y servir. Formato 4:5 para ocupar la pantalla del teléfono y componer en vertical. Luz de mañana en la finca y luz controlada en la tostadora, con una paleta de verdes y tierras que el color unifica.",
-      deliverables: [
-        "Pieza principal 4:5 (1:30)",
-        "Corte 16:9 para web (1:30)",
-        "Tres anuncios de 15 segundos",
-      ],
+        "Rodaje nativo en 9:16, con ritmo marcado desde el primer plano. Dirección, cámara, montaje y color de principio a fin, acompañados de piezas de contenido con la misma identidad visual.",
+      deliverables: ["Video promocional 9:16", "Dos piezas de contenido 9:16 para redes"],
     },
-    stills: framesFor("PENDIENTE04", "Origen"),
-    format: "6K · 4:5 · 24 fps",
-    duration: "01:30",
-    credits: [
-      { role: "Dirección y guion", name: "Diego Fernando Galindo Noguera" },
-      { role: "Música original", name: "Por confirmar" },
+    stills: framesFor("eMei9WKMxs8", "Vértice Visual, video promocional"),
+    format: "Vertical · 9:16",
+    extraVideos: [
+      { youtubeId: "mBpFdE2b6LA", aspectRatio: "9:16", title: "Vértice Visual · Contenido 1" },
+      { youtubeId: "O8Ck2HTXoOg", aspectRatio: "9:16", title: "Vértice Visual · Contenido 2" },
     ],
+    credits: [{ role: "Dirección, cámara, montaje y color", name: "Diego Fernando Galindo Noguera" }],
   },
 ];
 
