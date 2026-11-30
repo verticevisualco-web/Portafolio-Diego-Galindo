@@ -1,7 +1,7 @@
 import type { ReactNode } from "react";
 import { notFound } from "next/navigation";
 import { ShowreelHero } from "@/components/media/ShowreelHero";
-import { StackedProjects } from "@/components/media/StackedProjects";
+import { ProjectWheel } from "@/components/media/ProjectWheel";
 import { AboutSplit } from "@/components/sections/AboutSplit";
 import { ClientsMarquee } from "@/components/sections/ClientsMarquee";
 import { Button } from "@/components/ui/Button";
@@ -58,7 +58,9 @@ export default function HomePage() {
             </Button>
           }
         />
-        <StackedProjects projects={featured} viewLabel={labels.viewProject} />
+      </section>
+      <section aria-label={labels.featured} className="-mt-4 md:-mt-8">
+        <ProjectWheel projects={featured} viewLabel={labels.viewProject} />
       </section>
 
       <div className="mt-28 border-y border-line md:mt-40">

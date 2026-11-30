@@ -46,7 +46,7 @@ Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizad
 - **Animaciones:** Sutiles y fluidas (`cubic-bezier(0.22, 1, 0.36, 1)`), sin rebotes ni efectos invasivos. Respetar `prefers-reduced-motion`.
 - **Lenguaje de UI** (inspirado en una referencia en video, adaptado a esta paleta):
   - Navegación en píldoras flotantes ("Menú" + "Contacto" con círculo dorado) y menú a pantalla completa (`layout/PillNav`). Al desplazarse, la barra gana un fondo carbón translúcido con desenfoque y línea de 1px.
-  - Portada a sangre con el showreel (`media/ShowreelHero`), proyectos destacados apilados con `position: sticky` (`media/StackedProjects`), "Sobre mí" en dos columnas (`sections/AboutSplit`), cinta de clientes (`sections/ClientsMarquee`) y pie con el nombre a gran escala (`layout/Footer`).
+  - Portada a sangre con el showreel (`media/ShowreelHero`), proyectos destacados en una rueda 3D que gira sin parar y adelanta la tarjeta bajo el cursor, deteniéndose (`media/ProjectWheel`, solo CSS; se repiten tarjetas si hay pocos proyectos), "Sobre mí" en dos columnas (`sections/AboutSplit`), cinta de clientes (`sections/ClientsMarquee`) y pie con el nombre a gran escala (`layout/Footer`).
   - Páginas interiores: encabezado común `layout/PageHero` (titular en serif itálica), tarjetas `rounded-[1.25rem] border border-line bg-elevated`, botón por defecto en píldora con círculo dorado (`ui/Button`, variantes `pill | line | text`).
   - Aparición al entrar en pantalla con `ui/Reveal`.
 

@@ -140,3 +140,61 @@
     transform: translateY(200%);
   }
 }
+
+/* ---------- Rueda 3D de proyectos (componente <ProjectWheel>) ---------- */
+.wheel-stage {
+  --w: 10.5rem; /* ancho de cada tarjeta */
+  --gap: 0.75rem;
+  perspective: 1200px;
+  /* Recorta solo en horizontal: las tarjetas delanteras pueden sobresalir arriba y abajo */
+  overflow-x: clip;
+  padding-block: 4.5rem;
+}
+@media (min-width: 768px) {
+  .wheel-stage {
+    --w: 18rem;
+    --gap: 1.5rem;
+    perspective: 2200px;
+    padding-block: 6rem;
+  }
+}
+.wheel-tilt {
+  transform-style: preserve-3d;
+  transform: rotateX(-6deg);
+}
+.wheel-ring {
+  position: relative;
+  width: var(--w);
+  aspect-ratio: 3 / 4;
+  margin-inline: auto;
+  transform-style: preserve-3d;
+  animation: wheel-spin var(--wheel-duration, 60s) linear infinite;
+}
+/* La rueda se detiene mientras el cursor o el foco están sobre una tarjeta */
+.wheel-stage:has(.wheel-card:hover, .wheel-card :focus-visible) .wheel-ring {
+  animation-play-state: paused;
+}
+.wheel-card {
+  --a: calc(360deg / var(--n) * var(--i));
+  --r: calc(var(--w) / 2 / tan(180deg / var(--n)) + var(--gap));
+  position: absolute;
+  inset: 0;
+  transform: rotateY(var(--a)) translateZ(var(--r));
+  backface-visibility: hidden;
+  transition: transform var(--duration-slow) var(--ease-cinematic);
+}
+.wheel-card:hover,
+.wheel-card:has(:focus-visible) {
+  transform: rotateY(var(--a)) translateZ(calc(var(--r) + 5rem)) scale(1.08);
+  z-index: 1;
+}
+@keyframes wheel-spin {
+  to {
+    transform: rotateY(-360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .wheel-ring {
+    animation: none;
+  }
+}
