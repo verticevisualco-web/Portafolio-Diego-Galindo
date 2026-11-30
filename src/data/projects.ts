@@ -151,37 +151,30 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "detras-de-ceniza",
-    title: "Detrás de «Ceniza»",
-    client: "Cortometraje independiente",
+    // TODO: confirmar rol, entregables y equipo; los textos son un borrador.
+    slug: "paramo-de-santurban-2025",
+    title: "Páramo de Santurbán",
+    client: "Proyecto personal",
     category: "cine-bts",
-    year: 2024,
-    location: "Bogotá, Colombia",
-    youtubeId: "PENDIENTE03",
+    year: 2025,
+    location: "Páramo de Santurbán, Colombia",
+    youtubeId: "NcuFuENGk78",
     aspectRatio: "16:9",
     featured: true,
     isShowreel: false,
     role: ["Dirección", "Cámara", "Montaje"],
     summary:
-      "Documental del rodaje de un cortometraje de época en cinco noches. El trabajo invisible del equipo, contado sin entrevistas a cámara.",
+      "Teaser de un viaje con amigos por la montaña, en el Páramo de Santurbán. El paisaje, el camino y la amistad contados en pocos segundos.",
     narrative: {
       challenge:
-        "Registrar el rodaje sin interferir con un set pequeño, oscuro y con poco tiempo. La producción quería una pieza para festivales y para agradecer al equipo.",
+        "Condensar un viaje entre amigos por el páramo en un teaser corto que transmitiera la escala del paisaje y el ambiente del grupo.",
       approach:
-        "Cámara ligera y lentes luminosos para trabajar con la luz del propio set, siempre fuera del eje de la cámara principal. Estructura observacional: las voces del equipo aparecen en off, captadas en el momento. El color respeta el look del cortometraje para que ambas piezas dialoguen.",
-      deliverables: [
-        "Documental BTS 16:9 (8:20)",
-        "Tráiler del BTS (1:10)",
-        "Fotogramas para prensa",
-      ],
+        "Cámara cercana al grupo, sin puesta en escena, alternando con planos abiertos del páramo. El montaje sigue el ritmo del camino y deja respirar el paisaje.",
+      deliverables: ["Teaser 16:9"],
     },
-    stills: framesFor("PENDIENTE03", "Detrás de «Ceniza»"),
-    format: "4K · 2.39:1 en 16:9 · 24 fps",
-    duration: "08:20",
-    credits: [
-      { role: "Dirección y cámara BTS", name: "Diego Fernando Galindo Noguera" },
-      { role: "Dirección del cortometraje", name: "Por confirmar" },
-    ],
+    stills: framesFor("NcuFuENGk78", "Páramo de Santurbán"),
+    format: "16:9",
+    credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
   {
     slug: "origen-cafe-de-altura",
