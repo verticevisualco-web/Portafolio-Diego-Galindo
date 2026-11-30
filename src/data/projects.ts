@@ -92,7 +92,7 @@ export const projects: Project[] = [
     stills: [],
   },
   {
-    // TODO: confirmar lugar, disciplina y entregables reales; los textos son un borrador.
+    // TODO: confirmar el lugar exacto.
     slug: "andes-epic-2025",
     title: "Andes Epic 2025",
     client: "Andes Epic",
@@ -103,15 +103,15 @@ export const projects: Project[] = [
     aspectRatio: "9:16",
     featured: true,
     isShowreel: false,
-    role: ["Dirección", "Diseño de contenidos"],
+    role: ["Dirección", "Diseño de contenidos", "Fotografía y video"],
     summary:
-      "Dirección y diseño de contenidos para Andes Epic 2025, carrera de ciclismo de montaña. Piezas verticales para redes, con la lluvia, el barro y la intensidad de la competencia.",
+      "Cobertura completa en foto y video de Andes Epic 2025, carrera de ciclismo de montaña. Dirección y diseño de contenidos verticales para redes, con la lluvia, el barro y la intensidad de la competencia.",
     narrative: {
       challenge:
         "Andes Epic se presenta como «la carrera de Colombia». El reto era traducir una jornada de ciclismo de montaña, bajo la lluvia y entre el barro, a contenido vertical para redes: piezas cortas, claras y con la energía del evento.",
       approach:
-        "Dirección del rodaje y diseño de las piezas desde el formato 9:16. Atención al detalle: el barro en las bicicletas, el esfuerzo en la llegada, la organización detrás de la meta. Ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
-      deliverables: ["Pieza vertical 9:16 para redes", "Fotografía del evento"],
+        "Cobertura de principio a fin en foto y video, con dirección del rodaje y diseño de las piezas desde el formato 9:16. Atención al detalle: el barro en las bicicletas, el esfuerzo en la llegada, la organización detrás de la meta. Ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
+      deliverables: ["Cobertura fotográfica completa del evento", "Cobertura en video del evento", "Pieza vertical 9:16 para redes"],
     },
     stills: [
       { src: "/stills/andes-epic-2025/05.jpg", alt: "Andes Epic: ciclista bajo la lluvia llegando a la meta", orientation: "vertical" },
@@ -127,7 +127,7 @@ export const projects: Project[] = [
     ],
     poster: "/stills/andes-epic-2025/03.jpg",
     format: "Vertical · 9:16",
-    credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
+    credits: [{ role: "Dirección, diseño de contenidos, fotografía y video", name: "Diego Fernando Galindo Noguera" }],
   },
   {
     // Datos del hotel según su ficha en Green Apple Travel.
