@@ -14,6 +14,7 @@ export const site = {
   nav: [
     { label: "Inicio", href: "/" },
     { label: "Proyectos", href: "/proyectos" },
+    { label: "Color", href: "/color" },
     { label: "Sobre mí", href: "/sobre-mi" },
     { label: "Contacto", href: "/contacto" },
   ] as readonly NavItem[],
@@ -61,6 +62,13 @@ export const site = {
     notFoundTitle: "Esta página no existe",
     notFoundCta: "Volver al inicio",
     rights: "Todos los derechos reservados.",
+    colorEyebrow: "Proceso",
+    colorTitle: "Color",
+    colorIntro:
+      "Cómo revelo el color: del material LOG a la corrección técnica en REC.709 y al grade final en Lumetri Color. Cambia de etapa y arrastra el divisor para comparar.",
+    colorFrameTitle: "Proceso de corrección de color interactivo",
+    colorOpenFull: "Abrir a pantalla completa",
+    colorPage: "/color-grading/index.html",
     menu: "Menú",
     closeMenu: "Cerrar menú",
     close: "Cerrar",
