@@ -37,7 +37,7 @@ export const profile: Profile = {
   title: "Realizador audiovisual · Director y editor",
   location: "Colombia · Disponible para viajar",
   manifesto: "Cubro el detalle. Del rodaje a la estrategia, cada pieza pensada para contar y para llegar.",
-  portrait: undefined, // TODO: "/images/retrato.jpg"
+  portrait: "/images/retrato.jpg",
   bio: [
     "Soy realizador audiovisual. Cuento con equipo propio para cubrir eventos o levantar una producción de alto nivel, con iluminación que va de línea cine a kits portátiles para creación de contenido.",
     "Me gusta cubrir el detalle: lo que pasa entre una acción y la siguiente. Edito el audio, hago el montaje y planifico los contenidos para que cada pieza tenga un propósito claro.",

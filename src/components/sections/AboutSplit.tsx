@@ -18,7 +18,11 @@ export function AboutSplit({ profile, eyebrow, ctaLabel, headingLevel: Heading =
     <section className="relative md:grid md:grid-cols-2">
       <div className="film-grain relative h-[70svh] overflow-hidden bg-elevated md:sticky md:top-0 md:h-[100svh]">
         {profile.portrait && (
-          <FallbackImage sources={[profile.portrait]} alt={profile.name} sizes="(min-width: 768px) 50vw, 100vw" className="object-cover" />
+          <>
+            <FallbackImage sources={[profile.portrait]} alt={profile.name} sizes="(min-width: 768px) 50vw, 100vw" className="object-cover object-[50%_30%]" />
+            {/* Velado superior para que la navegación se lea sobre una foto clara */}
+            <div aria-hidden className="absolute inset-x-0 top-0 h-40 bg-gradient-to-b from-bg/70 to-transparent" />
+          </>
         )}
         {!profile.portrait && (
           <span

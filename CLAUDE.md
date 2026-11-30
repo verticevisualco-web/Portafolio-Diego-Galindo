@@ -60,4 +60,5 @@ Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizad
 - Tailwind v4: los tokens se exponen como utilidades en `src/app/globals.css` (`@theme inline`): `bg-bg`, `bg-elevated`, `border-line`, `text-fg`, `text-muted`, `text-accent`, `font-serif`, `font-sans`, `ease-cine`. Las clases deben ser literales (nada de `md:grid-cols-${n}`).
 - Proyectos reales: Showreel, Andes Epic 2025, Turrim Dei (2 videos), Páramo de Santurbán, NIDO · Making of, Vértice Visual (3 videos). Sus textos son borradores a confirmar por Diego (ver `// TODO`).
 - Contacto real: correo `diego.galindo.filmmaking@gmail.com`, teléfono/WhatsApp `+57 314 330 6173`, Instagram `@diego.vertice` (única red por ahora).
-- Pendiente de datos reales: cifras (`metrics`, ocultas), retrato (`profile.portrait`), texto de disponibilidad en Contacto, lista concreta de equipo.
+- Retrato en `public/images/retrato.jpg` (`profile.portrait`), con velado superior para que la navegación se lea.
+- Pendiente de datos reales: cifras (`metrics`, ocultas), texto de disponibilidad en Contacto, lista concreta de equipo.
