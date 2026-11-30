@@ -3,7 +3,7 @@
 ## 1. Propósito del proyecto
 Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizador audiovisual con marca propia (**Vértice Visual**). Cubre eventos y producciones de alto nivel con equipo propio (iluminación de línea cine a kits portátiles), y trabaja el detalle, el montaje, la edición de audio y la planificación de contenidos. Categorías: cobertura deportiva, hospitalidad (hoteles y gastronomía), piezas de marca y making of / *behind the scenes*.
 - **Objetivo principal:** Presentar un *Showreel* protagonista y casos de estudio completos que demuestren criterio visual, ejecución técnica y capacidad narrativa.
-- **Alcance:** Producción audiovisual tradicional y cinematográfica. La IA solo se menciona como **apoyo para el análisis de tendencias y métricas de contenido** (estrategia), nunca como herramienta que genera las piezas. No crear secciones dedicadas a IA.
+- **Alcance:** Producción audiovisual tradicional y cinematográfica: el rodaje, la dirección y el criterio creativo son de Diego. La IA se menciona como **apoyo en su flujo de trabajo**: análisis de tendencias y métricas de contenido, optimización de piezas, tareas rutinarias de edición y creación de motion graphics. No crear secciones dedicadas a IA; mencionarla con naturalidad dentro de la bio y las capacidades.
 - **Veracidad:** No inventar datos (clientes, cifras, fechas, lugares, equipo, créditos). Lo que no esté confirmado por Diego se marca con `// TODO` en `src/data/` o se oculta.
 
 ## 2. Stack técnico y despliegue

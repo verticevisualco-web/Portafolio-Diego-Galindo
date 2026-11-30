@@ -15,14 +15,15 @@ export const gear: GearGroup[] = [
   },
   {
     label: "Postproducción",
-    items: ["Montaje", "Edición de audio"],
+    items: ["Montaje", "Edición de audio", "Motion graphics"],
   },
   {
     label: "Contenido y estrategia",
     items: [
       "Planificación de contenidos",
       "Estudio de tráfico de cuentas",
-      "Análisis de métricas globales y tendencias, con apoyo de IA",
+      "Análisis de métricas globales y tendencias",
+      "Flujo apoyado en IA: optimización de piezas, tareas rutinarias de edición y motion graphics",
     ],
   },
 ];

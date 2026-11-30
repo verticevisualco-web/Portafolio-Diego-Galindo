@@ -41,7 +41,8 @@ export const profile: Profile = {
   bio: [
     "Soy realizador audiovisual. Cuento con equipo propio para cubrir eventos o levantar una producción de alto nivel, con iluminación que va de línea cine a kits portátiles para creación de contenido.",
     "Me gusta cubrir el detalle: lo que pasa entre una acción y la siguiente. Edito el audio, hago el montaje y planifico los contenidos para que cada pieza tenga un propósito claro.",
-    "También estudio el tráfico de las cuentas y analizo métricas globales de contenido, apoyándome en inteligencia artificial, para descubrir tendencias antes de que aparezcan.",
+    "También estudio el tráfico de las cuentas y analizo métricas globales de contenido para descubrir tendencias antes de que aparezcan.",
+    "En mi flujo de trabajo me apoyo en la inteligencia artificial para optimizar las piezas y agilizar tareas rutinarias de edición y la creación de motion graphics. Así dedico más tiempo a lo que importa: la historia y el detalle.",
   ],
   approach: [
     "Cubro el detalle. Lo que pasa entre una acción y la siguiente suele ser donde está la historia.",
