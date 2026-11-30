@@ -90,6 +90,7 @@ export const projects: Project[] = [
       deliverables: ["Showreel 16:9"],
     },
     stills: [],
+    poster: "/stills/showreel-2026/escenas.jpg",
   },
   {
     slug: "andes-epic-2025",
