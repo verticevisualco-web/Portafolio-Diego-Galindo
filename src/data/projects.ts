@@ -192,10 +192,10 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    // TODO: confirmar qué es NIDO (cortometraje, videoclip…), lugar, entregables y equipo; los textos son un borrador.
+    // TODO: confirmar lugar y equipo del cortometraje (dirección, producción).
     slug: "nido-making-of-2025",
     title: "NIDO · Making of",
-    client: "NIDO",
+    client: "Cortometraje NIDO",
     category: "cine-bts",
     year: 2025,
     location: "Colombia",
@@ -205,13 +205,13 @@ export const projects: Project[] = [
     isShowreel: false,
     role: ["Making of"],
     summary:
-      "Making of de NIDO. El trabajo del equipo detrás de cámaras, registrado durante el rodaje.",
+      "Making of del cortometraje NIDO. El trabajo del equipo detrás de cámaras, registrado durante el rodaje.",
     narrative: {
       challenge:
-        "Registrar el proceso de producción de NIDO sin interferir con el rodaje, y convertirlo en una pieza con identidad propia.",
+        "Registrar el proceso de producción del cortometraje NIDO sin interferir con el rodaje, y convertirlo en una pieza con identidad propia.",
       approach:
         "Cámara discreta y siempre fuera del eje de la cámara principal, atenta a los momentos de preparación, conversación y espera que no se ven en la pieza final.",
-      deliverables: ["Making of 16:9"],
+      deliverables: ["Making of del cortometraje (16:9)"],
     },
     stills: [
       { src: "/stills/nido-making-of-2025/01.jpg", alt: "NIDO: un hombre y un niño revisan juntos un cuaderno" },
