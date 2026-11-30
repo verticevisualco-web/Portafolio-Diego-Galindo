@@ -44,6 +44,10 @@ export default async function ProjectPage({ params }: PageProps) {
   const next = getNextProject(slug);
   const { labels } = site;
   const vertical = project.aspectRatio === "9:16";
+  const videos = [
+    { youtubeId: project.youtubeId, aspectRatio: project.aspectRatio, title: project.title },
+    ...(project.extraVideos ?? []),
+  ];
 
   const metadata: MetadataItem[] = [
     { label: labels.client, value: project.client },
@@ -82,18 +86,40 @@ export default async function ProjectPage({ params }: PageProps) {
         </div>
       </header>
 
-      {/* Video */}
+      {/* Video(s): cada reproductor es un facade; ningún iframe hasta el clic */}
       <section className="container-editorial mt-12 md:mt-16">
-        <Reveal className={playerWidthClass[project.aspectRatio]}>
-          <LiteYouTubeEmbed
-            id={project.youtubeId}
-            title={project.title}
-            aspectRatio={project.aspectRatio}
-            poster={project.poster}
-            playLabel={labels.play}
-            className="rounded-[1.25rem] border border-line"
-          />
-        </Reveal>
+        {videos.length === 1 ? (
+          <Reveal className={playerWidthClass[project.aspectRatio]}>
+            <LiteYouTubeEmbed
+              id={project.youtubeId}
+              title={project.title}
+              aspectRatio={project.aspectRatio}
+              poster={project.poster}
+              playLabel={labels.play}
+              className="rounded-[1.25rem] border border-line"
+            />
+          </Reveal>
+        ) : (
+          <div
+            className={`mx-auto grid gap-4 ${
+              vertical ? (videos.length === 2 ? "max-w-[54rem] grid-cols-2" : "grid-cols-2 md:grid-cols-3") : "md:grid-cols-2"
+            }`}
+          >
+            {videos.map((v, i) => (
+              <Reveal key={v.youtubeId} delay={i * 100}>
+                <LiteYouTubeEmbed
+                  id={v.youtubeId}
+                  title={v.title}
+                  aspectRatio={v.aspectRatio}
+                  poster={i === 0 ? project.poster : undefined}
+                  playLabel={labels.play}
+                  sizes="(min-width: 768px) 33vw, 50vw"
+                  className="rounded-[1.25rem] border border-line"
+                />
+              </Reveal>
+            ))}
+          </div>
+        )}
       </section>
 
       {/* Ficha técnica */}

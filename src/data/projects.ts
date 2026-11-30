@@ -22,6 +22,12 @@ export interface Narrative {
   deliverables: string[];
 }
 
+export interface ExtraVideo {
+  youtubeId: string;
+  aspectRatio: AspectRatio;
+  title: string;
+}
+
 export interface Project {
   slug: string;
   title: string;
@@ -44,6 +50,8 @@ export interface Project {
   credits?: Credit[];
   /** Poster local opcional en /public (prioridad sobre el thumbnail de YouTube). */
   poster?: string;
+  /** Videos adicionales del mismo proyecto (cada uno con su propio facade). */
+  extraVideos?: ExtraVideo[];
 }
 
 export const categories: Record<Category, string> = {
@@ -118,10 +126,10 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    // TODO: confirmar año, ortografía (Turim / Turrim), lugar y entregables; los textos son un borrador.
-    slug: "turim-dei-hotel-boutique",
-    title: "Turim Dei",
-    client: "Turim Dei Hotel Boutique",
+    // Datos del hotel según su ficha en Green Apple Travel. TODO: confirmar año.
+    slug: "turrim-dei-hotel-boutique",
+    title: "Turrim Dei",
+    client: "Turrim Dei Hotel Boutique",
     category: "hospitality",
     year: 2025,
     location: "Barbosa, Santander",
@@ -131,16 +139,17 @@ export const projects: Project[] = [
     isShowreel: false,
     role: ["Dirección", "Cámara", "Montaje y Color"],
     summary:
-      "Pieza vertical para Turim Dei Hotel Boutique. Los espacios, la luz y los detalles del hotel, pensados para verse en el teléfono.",
+      "Piezas verticales para Turrim Dei, hotel boutique en Barbosa, Santander. Sus espacios, su luz y sus detalles, pensados para verse en el teléfono.",
     narrative: {
       challenge:
-        "Mostrar la experiencia de un hotel boutique en una pieza vertical corta, que invite a reservar sin caer en el lenguaje de catálogo.",
+        "Turrim Dei es un hotel boutique de 23 habitaciones, con bar y restaurante, en Barbosa, Santander. El reto era mostrar esa experiencia en piezas verticales cortas que invitaran a reservar sin caer en el lenguaje de catálogo.",
       approach:
-        "Rodaje nativo en 9:16, con movimientos suaves y planos de detalle que siguen la luz de los espacios. Dirección, cámara, montaje y color de principio a fin.",
-      deliverables: ["Pieza vertical 9:16 para redes"],
+        "Rodaje nativo en 9:16, con movimientos suaves y planos de detalle que siguen la luz de las habitaciones, el bar y el restaurante. Dirección, cámara, montaje y color de principio a fin.",
+      deliverables: ["Dos piezas verticales 9:16 para redes"],
     },
-    stills: framesFor("COHw4DMeBmg", "Turim Dei Hotel Boutique"),
+    stills: framesFor("COHw4DMeBmg", "Turrim Dei Hotel Boutique"),
     format: "Vertical · 9:16",
+    extraVideos: [{ youtubeId: "EZQbeTaSy4g", aspectRatio: "9:16", title: "Turrim Dei · Pieza 2" }],
     credits: [{ role: "Dirección, cámara, montaje y color", name: "Diego Fernando Galindo Noguera" }],
   },
   {
