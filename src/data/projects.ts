@@ -118,37 +118,30 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    slug: "casa-del-mar-hotel",
-    title: "La hora azul",
-    client: "Casa del Mar Hotel Boutique",
+    // TODO: confirmar año, ortografía (Turim / Turrim), lugar y entregables; los textos son un borrador.
+    slug: "turim-dei-hotel-boutique",
+    title: "Turim Dei",
+    client: "Turim Dei Hotel Boutique",
     category: "hospitality",
     year: 2025,
-    location: "Cartagena, Colombia",
-    youtubeId: "PENDIENTE02",
+    location: "Barbosa, Santander",
+    youtubeId: "COHw4DMeBmg",
     aspectRatio: "9:16",
     featured: true,
     isShowreel: false,
-    role: ["Dirección", "Dirección de fotografía", "Montaje"],
+    role: ["Dirección", "Cámara", "Montaje y Color"],
     summary:
-      "Un día completo en un hotel boutique del centro histórico, del primer café a la cena en la terraza. Pensado para verse en vertical.",
+      "Pieza vertical para Turim Dei Hotel Boutique. Los espacios, la luz y los detalles del hotel, pensados para verse en el teléfono.",
     narrative: {
       challenge:
-        "El hotel quería contenido para reservas directas que se sintiera como estar allí, sin el lenguaje de folleto turístico. Se rodaba con el hotel en operación y huéspedes reales.",
+        "Mostrar la experiencia de un hotel boutique en una pieza vertical corta, que invite a reservar sin caer en el lenguaje de catálogo.",
       approach:
-        "Rodaje en vertical nativo con estabilizador y luz natural, completada con una sola fuente suave en interiores. Planos de detalle (texturas, vapor, manos) y movimientos lentos que siguen la luz del día. El sonido ambiente del patio y la cocina hace de banda sonora.",
-      deliverables: [
-        "Pieza principal 9:16 (1:00)",
-        "Seis cápsulas para historias (0:15)",
-        "Banco de 40 fotogramas para web",
-      ],
+        "Rodaje nativo en 9:16, con movimientos suaves y planos de detalle que siguen la luz de los espacios. Dirección, cámara, montaje y color de principio a fin.",
+      deliverables: ["Pieza vertical 9:16 para redes"],
     },
-    stills: framesFor("PENDIENTE02", "La hora azul"),
-    format: "4K · 9:16 · 24 fps",
-    duration: "01:00",
-    credits: [
-      { role: "Dirección y fotografía", name: "Diego Fernando Galindo Noguera" },
-      { role: "Producción", name: "Por confirmar" },
-    ],
+    stills: framesFor("COHw4DMeBmg", "Turim Dei Hotel Boutique"),
+    format: "Vertical · 9:16",
+    credits: [{ role: "Dirección, cámara, montaje y color", name: "Diego Fernando Galindo Noguera" }],
   },
   {
     // TODO: confirmar rol, entregables y equipo; los textos son un borrador.
