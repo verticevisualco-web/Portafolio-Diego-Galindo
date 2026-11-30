@@ -96,7 +96,7 @@ const html = `<!doctype html>
 <body>
 <header>
   <div class="box">CORRECCIÓN DE COLOR</div>
-  <p>Vértice Visual · proceso LOG → REC.709 → GRADE en Lumetri Color (Premiere Pro). Cambia de etapa en los clips héroe y arrastra el divisor en cada clip para comparar el material LOG con el grade final. Todos los valores son los aplicados en el proyecto.</p>
+  <p>Proceso LOG → REC.709 → GRADE en Lumetri Color (Premiere Pro). Cambia de etapa en los clips héroe y arrastra el divisor en cada clip para comparar el material LOG con el grade final. Todos los valores son los aplicados en el proyecto.</p>
 </header>
 <main>
   <h2>Clips héroe · por etapas</h2>
