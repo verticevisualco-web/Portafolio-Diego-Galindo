@@ -48,8 +48,13 @@ export const profile: Profile = {
     "Escalo el equipo al proyecto: de iluminación de línea cine a un kit portátil para creación de contenido, sin perder calidad de imagen.",
     "Pienso más allá del rodaje: edito el audio, monto, planifico los contenidos y leo las métricas para que cada pieza llegue a quien debe.",
   ],
-  /* Trayectoria oculta hasta tener los datos reales: la sección solo aparece si hay elementos. */
-  milestones: [],
+  milestones: [
+    {
+      period: "2024",
+      title: "Prácticas profesionales · Sancho BBDO",
+      detail: "Área de research, como editor de video e investigador.",
+    },
+  ],
   contact: {
     email: "diego.galindo.filmmaking@gmail.com",
     phone: { display: "+57 314 330 6173", href: "tel:+573143306173" },
