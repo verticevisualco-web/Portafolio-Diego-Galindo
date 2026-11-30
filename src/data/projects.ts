@@ -192,13 +192,13 @@ export const projects: Project[] = [
     credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
   {
-    // TODO: confirmar lugar y equipo del cortometraje (dirección, producción).
+    // TODO: confirmar equipo del cortometraje (dirección, producción) para los créditos.
     slug: "nido-making-of-2025",
     title: "NIDO · Making of",
     client: "Cortometraje NIDO",
     category: "cine-bts",
     year: 2025,
-    location: "Colombia",
+    location: "Bucaramanga, Santander",
     youtubeId: "uWYFUGiUw_0",
     aspectRatio: "16:9",
     featured: true,
