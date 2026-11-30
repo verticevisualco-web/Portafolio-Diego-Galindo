@@ -92,13 +92,12 @@ export const projects: Project[] = [
     stills: [],
   },
   {
-    // TODO: confirmar el lugar exacto.
     slug: "andes-epic-2025",
     title: "Andes Epic 2025",
     client: "Andes Epic",
     category: "deporte",
     year: 2025,
-    location: "Colombia",
+    location: "Barbosa, Santander",
     youtubeId: "DV-uAJ46oso",
     aspectRatio: "9:16",
     featured: true,
