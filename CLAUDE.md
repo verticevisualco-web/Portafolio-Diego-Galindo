@@ -29,7 +29,7 @@ Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizad
    - `role`: array de roles desempeñados (ej. `["Dirección", "Cámara", "Montaje y Color"]`).
    - `summary`: resumen ejecutivo de 2 líneas.
    - `narrative`: objeto con `challenge` (contexto/reto), `approach` (decisiones visuales, cámara, luz, ritmo) y `deliverables` (piezas entregadas).
-   - `stills`: galería de fotogramas (por defecto `framesFor(youtubeId, title)`; mejor exportar fotogramas propios a `public/stills/<slug>/`).
+   - `stills`: galería de fotogramas propios en alta calidad, en `public/stills/<slug>/` (1920 px, JPEG). No usar los fotogramas automáticos de YouTube (480×360). Si un proyecto tiene fotogramas, uno de ellos sirve de `poster`.
    - Opcionales: `format`, `duration`, `credits`, `poster`, `extraVideos` (más videos del mismo proyecto; se muestran junto al principal, cada uno con su facade).
 4. **Secciones condicionales:** si una lista de datos está vacía, su sección no se muestra (`metrics` → cifras; `milestones` → trayectoria; `stills`, `credits`, `extraVideos`).
 
@@ -58,7 +58,7 @@ Sitio web de portafolio personal de **Diego Fernando Galindo Noguera**, realizad
 ## 6. Notas de implementación (estado actual)
 - Next.js 16: `params` en páginas dinámicas es una `Promise` (usar `await params`).
 - Tailwind v4: los tokens se exponen como utilidades en `src/app/globals.css` (`@theme inline`): `bg-bg`, `bg-elevated`, `border-line`, `text-fg`, `text-muted`, `text-accent`, `font-serif`, `font-sans`, `ease-cine`. Las clases deben ser literales (nada de `md:grid-cols-${n}`).
-- Proyectos reales: Showreel, Andes Epic 2025, Turrim Dei (2 videos), Páramo de Santurbán, NIDO · Making of, Vértice Visual (3 videos). Sus textos son borradores a confirmar por Diego (ver `// TODO`).
+- Proyectos reales: Showreel, Andes Epic 2025, Turrim Dei (2 videos), Páramo de Santurbán, NIDO · Making of, Vértice Visual (3 videos). Sus textos son borradores a confirmar por Diego (ver `// TODO`). Solo NIDO tiene fotogramas propios; el resto, pendientes.
 - Contacto real: correo `diego.galindo.filmmaking@gmail.com`, teléfono/WhatsApp `+57 314 330 6173`, Instagram `@diego.vertice` (única red por ahora).
 - Retrato en `public/images/retrato.jpg` (`profile.portrait`), con velado superior para que la navegación se lea.
 - Pendiente de datos reales: cifras (`metrics`, ocultas), texto de disponibilidad en Contacto, lista concreta de equipo.

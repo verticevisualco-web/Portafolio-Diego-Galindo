@@ -1,5 +1,3 @@
-import { youtubeFrame } from "@/utils/youtube";
-
 export type Category = "deporte" | "hospitality" | "cine-bts" | "marca";
 export type AspectRatio = "16:9" | "9:16" | "4:5";
 
@@ -63,18 +61,10 @@ export const categories: Record<Category, string> = {
 
 export const categoryOrder: Category[] = ["deporte", "hospitality", "cine-bts", "marca"];
 
-/** Genera los tres fotogramas automáticos de YouTube como galería provisional. */
-function framesFor(id: string, title: string): Still[] {
-  return ([1, 2, 3] as const).map((n) => ({
-    src: youtubeFrame(id, n),
-    alt: `${title}, fotograma ${n}`,
-  }));
-}
-
 /*
  * Todos los proyectos usan videos reales de YouTube.
- * Para stills de mayor calidad, exporta fotogramas a /public/stills/<slug>/ y
- * reemplaza `framesFor(...)` por rutas locales.
+ * Fotogramas: exportados en alta calidad a /public/stills/<slug>/ (no usar los
+ * fotogramas automáticos de YouTube, que son de 480×360). Sin fotogramas, la galería no se muestra.
  */
 export const projects: Project[] = [
   {
@@ -120,7 +110,7 @@ export const projects: Project[] = [
         "Dirección del rodaje y diseño de las piezas desde el formato 9:16: encuadres pensados para el teléfono, ritmo de montaje marcado por la acción y un arranque que engancha en los primeros segundos.",
       deliverables: ["Pieza vertical 9:16 para redes"],
     },
-    stills: framesFor("DV-uAJ46oso", "Andes Epic 2025"),
+    stills: [],
     format: "Vertical · 9:16",
     credits: [{ role: "Dirección y diseño de contenidos", name: "Diego Fernando Galindo Noguera" }],
   },
@@ -146,7 +136,7 @@ export const projects: Project[] = [
         "Rodaje nativo en 9:16, con movimientos suaves y planos de detalle que siguen la luz de las habitaciones, el bar y el restaurante. Dirección, cámara, montaje y color de principio a fin.",
       deliverables: ["Dos piezas verticales 9:16 para redes"],
     },
-    stills: framesFor("COHw4DMeBmg", "Turrim Dei Hotel Boutique"),
+    stills: [],
     format: "Vertical · 9:16",
     extraVideos: [{ youtubeId: "EZQbeTaSy4g", aspectRatio: "9:16", title: "Turrim Dei · Pieza 2" }],
     credits: [{ role: "Dirección, cámara, montaje y color", name: "Diego Fernando Galindo Noguera" }],
@@ -173,7 +163,7 @@ export const projects: Project[] = [
         "Cámara cercana al grupo, sin puesta en escena, alternando con planos abiertos del páramo. El montaje sigue el ritmo del camino y deja respirar el paisaje.",
       deliverables: ["Teaser 16:9"],
     },
-    stills: framesFor("NcuFuENGk78", "Páramo de Santurbán"),
+    stills: [],
     format: "16:9",
     credits: [{ role: "Dirección, cámara y montaje", name: "Diego Fernando Galindo Noguera" }],
   },
@@ -199,7 +189,12 @@ export const projects: Project[] = [
         "Cámara discreta y siempre fuera del eje de la cámara principal, atenta a los momentos de preparación, conversación y espera que no se ven en la pieza final.",
       deliverables: ["Making of 16:9"],
     },
-    stills: framesFor("uWYFUGiUw_0", "NIDO, making of"),
+    stills: [
+      { src: "/stills/nido-making-of-2025/01.jpg", alt: "NIDO: un hombre y un niño revisan juntos un cuaderno" },
+      { src: "/stills/nido-making-of-2025/02.jpg", alt: "NIDO: rodaje en el aula, con el sonidista atento a la escena" },
+      { src: "/stills/nido-making-of-2025/03.jpg", alt: "NIDO: un hombre sostiene una caja de madera junto a la escalera" },
+    ],
+    poster: "/stills/nido-making-of-2025/02.jpg",
     format: "16:9",
     credits: [{ role: "Making of", name: "Diego Fernando Galindo Noguera" }],
   },
@@ -225,7 +220,7 @@ export const projects: Project[] = [
         "Rodaje nativo en 9:16, con ritmo marcado desde el primer plano. Dirección, cámara, montaje y color de principio a fin, acompañados de piezas de contenido con la misma identidad visual.",
       deliverables: ["Video promocional 9:16", "Dos piezas de contenido 9:16 para redes"],
     },
-    stills: framesFor("eMei9WKMxs8", "Vértice Visual, video promocional"),
+    stills: [],
     format: "Vertical · 9:16",
     extraVideos: [
       { youtubeId: "mBpFdE2b6LA", aspectRatio: "9:16", title: "Vértice Visual · Contenido 1" },

@@ -10,11 +10,6 @@ export function youtubeThumbnailChain(id: string): string[] {
   return (["maxresdefault", "sddefault", "hqdefault"] as const).map((q) => youtubeThumbnail(id, q));
 }
 
-/** Fotogramas automáticos que genera YouTube (inicio, medio y final del video). */
-export function youtubeFrame(id: string, frame: 1 | 2 | 3): string {
-  return `https://i.ytimg.com/vi/${id}/hq${frame}.jpg`;
-}
-
 /** URL de embed limpia en dominio sin cookies. Solo debe usarse tras interacción del usuario. */
 export function youtubeEmbedUrl(id: string): string {
   const params = new URLSearchParams({
