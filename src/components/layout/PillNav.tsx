@@ -22,9 +22,18 @@ interface PillNavProps {
 export function PillNav({ brand, items, socials, email, labels, contactHref }: PillNavProps) {
   const pathname = usePathname();
   const [open, setOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
   const menuButton = useRef<HTMLButtonElement>(null);
 
   useEffect(() => setOpen(false), [pathname]);
+
+  // Fondo sutil en cuanto la página se desplaza; arriba del todo la barra queda transparente.
+  useEffect(() => {
+    const onScroll = () => setScrolled(window.scrollY > 16);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
+  }, []);
 
   useEffect(() => {
     if (!open) return;
@@ -47,7 +56,11 @@ export function PillNav({ brand, items, socials, email, labels, contactHref }: P
 
   return (
     <>
-      <header className="pointer-events-none fixed inset-x-0 top-0 z-50">
+      <header
+        className={`pointer-events-none fixed inset-x-0 top-0 z-50 border-b transition-[background-color,border-color,backdrop-filter] duration-700 ease-cine ${
+          scrolled && !open ? "border-line bg-bg/75 backdrop-blur-xl" : "border-transparent bg-transparent"
+        }`}
+      >
         <div className="container-editorial flex h-[var(--nav-height)] items-center justify-between">
           <Link
             href="/"
